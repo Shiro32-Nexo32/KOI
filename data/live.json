@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T07:55:40.059Z",
-  "syncedAt": "2026-12-01T07:55:40.059Z",
+  "generatedAt": "2026-12-02T08:06:15.280Z",
+  "syncedAt": "2026-12-02T08:06:15.280Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1771,7 +1771,7 @@
       "profileIconId": 588,
       "tier": "MASTER",
       "division": "I",
-      "lp": 226,
+      "lp": 151,
       "wins": 79,
       "losses": 37,
       "winrate": 68.1,
@@ -2656,8 +2656,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (226 LP)",
-      "analystSummary": "Elyoya: MASTER I 226 LP · 20 partidas consultadas · 68.1% WR · KDA medio 5.1.",
+      "statusBadge": "MASTER I (151 LP)",
+      "analystSummary": "Elyoya: MASTER I 151 LP · 20 partidas consultadas · 68.1% WR · KDA medio 5.1.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -3891,6 +3891,15 @@
           "wins": 79,
           "losses": 37,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796198768376,
+          "tier": "MASTER",
+          "division": "I",
+          "lp": 151,
+          "wins": 79,
+          "losses": 37,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 3,
@@ -4433,7 +4442,7 @@
       "profileIconId": 588,
       "tier": "MASTER",
       "division": "I",
-      "lp": 319,
+      "lp": 244,
       "wins": 81,
       "losses": 36,
       "winrate": 69.2,
@@ -5308,8 +5317,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (319 LP)",
-      "analystSummary": "Supa: MASTER I 319 LP · 20 partidas consultadas · 69.2% WR · KDA medio 3.5.",
+      "statusBadge": "MASTER I (244 LP)",
+      "analystSummary": "Supa: MASTER I 244 LP · 20 partidas consultadas · 69.2% WR · KDA medio 3.5.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -6507,6 +6516,15 @@
           "wins": 81,
           "losses": 36,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796198772651,
+          "tier": "MASTER",
+          "division": "I",
+          "lp": 244,
+          "wins": 81,
+          "losses": 36,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 4,
@@ -6526,7 +6544,7 @@
       "profileIconId": 588,
       "tier": "MASTER",
       "division": "I",
-      "lp": 449,
+      "lp": 374,
       "wins": 85,
       "losses": 35,
       "winrate": 70.8,
@@ -7387,8 +7405,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (449 LP)",
-      "analystSummary": "Alvaro: MASTER I 449 LP · 20 partidas consultadas · 70.8% WR · KDA medio 5.2.",
+      "statusBadge": "MASTER I (374 LP)",
+      "analystSummary": "Alvaro: MASTER I 374 LP · 20 partidas consultadas · 70.8% WR · KDA medio 5.2.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
@@ -8646,6 +8664,15 @@
           "tier": "MASTER",
           "division": "I",
           "lp": 449,
+          "wins": 85,
+          "losses": 35,
+          "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796198775278,
+          "tier": "MASTER",
+          "division": "I",
+          "lp": 374,
           "wins": 85,
           "losses": 35,
           "note": "Sincronización automática desde OP.GG"
