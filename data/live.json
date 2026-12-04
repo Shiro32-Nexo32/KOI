@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-04T08:05:38.322Z",
-  "syncedAt": "2026-12-04T22:41:34.171Z",
+  "syncedAt": "2026-12-04T22:47:46.410Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
-  "status": "partial",
+  "status": "ok",
   "players": [
     {
       "id": "myrwn",
@@ -8719,17 +8719,12 @@
       "remakeLossMatchIds": []
     }
   ],
-  "errors": [
-    "Elyoya: OP.GG MCP HTTP 503: no available server\n",
-    "Jojopyun: OP.GG MCP HTTP 503: no available server\n",
-    "Supa: OP.GG MCP HTTP 503: no available server\n",
-    "Alvaro: OP.GG MCP HTTP 503: no available server\n"
-  ],
+  "errors": [],
   "meta": {
     "team": "KOI / MKOI",
     "region": "NA",
     "accountCount": 5,
-    "successfulCount": 1,
+    "successfulCount": 5,
     "mcpTools": [
       "lol_get_summoner_profile",
       "lol_list_summoner_matches"
