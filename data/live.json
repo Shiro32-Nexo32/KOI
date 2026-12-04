@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T07:55:55.148Z",
-  "syncedAt": "2026-12-03T07:55:55.148Z",
+  "generatedAt": "2026-12-04T08:05:38.322Z",
+  "syncedAt": "2026-12-04T08:05:38.322Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3903,7 +3903,7 @@
         }
       ],
       "formRank": 3,
-      "eloRank": 3,
+      "eloRank": 2,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgVVswhULfXGK6vDJRLqz0ihBxPaxCftpcA="
@@ -4442,7 +4442,7 @@
       "profileIconId": 588,
       "tier": "MASTER",
       "division": "I",
-      "lp": 169,
+      "lp": 94,
       "wins": 81,
       "losses": 36,
       "winrate": 69.2,
@@ -5317,8 +5317,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (169 LP)",
-      "analystSummary": "Supa: MASTER I 169 LP · 20 partidas consultadas · 69.2% WR · KDA medio 3.5.",
+      "statusBadge": "MASTER I (94 LP)",
+      "analystSummary": "Supa: MASTER I 94 LP · 20 partidas consultadas · 69.2% WR · KDA medio 3.5.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -6534,10 +6534,19 @@
           "wins": 81,
           "losses": 36,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796371535888,
+          "tier": "MASTER",
+          "division": "I",
+          "lp": 94,
+          "wins": 81,
+          "losses": 36,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 4,
-      "eloRank": 2,
+      "eloRank": 3,
       "remakeLossMatchIds": []
     },
     {
@@ -6553,7 +6562,7 @@
       "profileIconId": 588,
       "tier": "MASTER",
       "division": "I",
-      "lp": 299,
+      "lp": 224,
       "wins": 85,
       "losses": 35,
       "winrate": 70.8,
@@ -7414,8 +7423,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (299 LP)",
-      "analystSummary": "Alvaro: MASTER I 299 LP · 20 partidas consultadas · 70.8% WR · KDA medio 5.2.",
+      "statusBadge": "MASTER I (224 LP)",
+      "analystSummary": "Alvaro: MASTER I 224 LP · 20 partidas consultadas · 70.8% WR · KDA medio 5.2.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
@@ -8691,6 +8700,15 @@
           "tier": "MASTER",
           "division": "I",
           "lp": 299,
+          "wins": 85,
+          "losses": 35,
+          "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796371538319,
+          "tier": "MASTER",
+          "division": "I",
+          "lp": 224,
           "wins": 85,
           "losses": 35,
           "note": "Sincronización automática desde OP.GG"
