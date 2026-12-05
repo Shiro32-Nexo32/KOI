@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:05:38.322Z",
-  "syncedAt": "2026-12-04T22:47:46.410Z",
+  "generatedAt": "2026-12-05T07:55:38.971Z",
+  "syncedAt": "2026-12-05T07:55:38.972Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3903,7 +3903,7 @@
         }
       ],
       "formRank": 3,
-      "eloRank": 2,
+      "eloRank": 1,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgVVswhULfXGK6vDJRLqz0ihBxPaxCftpcA="
@@ -6562,7 +6562,7 @@
       "profileIconId": 588,
       "tier": "MASTER",
       "division": "I",
-      "lp": 224,
+      "lp": 149,
       "wins": 85,
       "losses": 35,
       "winrate": 70.8,
@@ -7423,8 +7423,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (224 LP)",
-      "analystSummary": "Alvaro: MASTER I 224 LP · 20 partidas consultadas · 70.8% WR · KDA medio 5.2.",
+      "statusBadge": "MASTER I (149 LP)",
+      "analystSummary": "Alvaro: MASTER I 149 LP · 20 partidas consultadas · 70.8% WR · KDA medio 5.2.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
@@ -8712,10 +8712,19 @@
           "wins": 85,
           "losses": 35,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796457338970,
+          "tier": "MASTER",
+          "division": "I",
+          "lp": 149,
+          "wins": 85,
+          "losses": 35,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 2,
-      "eloRank": 1,
+      "eloRank": 2,
       "remakeLossMatchIds": []
     }
   ],
