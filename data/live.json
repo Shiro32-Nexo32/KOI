@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T07:55:38.971Z",
-  "syncedAt": "2026-12-05T07:55:38.972Z",
+  "generatedAt": "2026-12-05T20:05:43.254Z",
+  "syncedAt": "2026-12-05T20:05:43.254Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1751,7 +1751,7 @@
         }
       ],
       "formRank": 5,
-      "eloRank": 4,
+      "eloRank": 3,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgUoI52Qb4ARj6Ux_dZ3PnnX1CYje9_XOas=",
@@ -1769,9 +1769,9 @@
       "team": "KOI / MKOI",
       "role": "JUNGLE",
       "profileIconId": 588,
-      "tier": "MASTER",
+      "tier": "DIAMOND",
       "division": "I",
-      "lp": 151,
+      "lp": 75,
       "wins": 79,
       "losses": 37,
       "winrate": 68.1,
@@ -2656,8 +2656,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (151 LP)",
-      "analystSummary": "Elyoya: MASTER I 151 LP · 20 partidas consultadas · 68.1% WR · KDA medio 5.1.",
+      "statusBadge": "DIAMOND I (75 LP)",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 20 partidas consultadas · 68.1% WR · KDA medio 5.1.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -3900,10 +3900,19 @@
           "wins": 79,
           "losses": 37,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796501135752,
+          "tier": "DIAMOND",
+          "division": "I",
+          "lp": 75,
+          "wins": 79,
+          "losses": 37,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 3,
-      "eloRank": 1,
+      "eloRank": 4,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgVVswhULfXGK6vDJRLqz0ihBxPaxCftpcA="
@@ -6546,7 +6555,7 @@
         }
       ],
       "formRank": 4,
-      "eloRank": 3,
+      "eloRank": 2,
       "remakeLossMatchIds": []
     },
     {
@@ -8724,7 +8733,7 @@
         }
       ],
       "formRank": 2,
-      "eloRank": 2,
+      "eloRank": 1,
       "remakeLossMatchIds": []
     }
   ],
