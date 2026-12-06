@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:05:43.254Z",
-  "syncedAt": "2026-12-05T20:05:43.254Z",
+  "generatedAt": "2026-12-06T20:05:37.713Z",
+  "syncedAt": "2026-12-06T20:05:37.713Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1751,7 +1751,7 @@
         }
       ],
       "formRank": 5,
-      "eloRank": 3,
+      "eloRank": 2,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgUoI52Qb4ARj6Ux_dZ3PnnX1CYje9_XOas=",
@@ -3912,7 +3912,7 @@
         }
       ],
       "formRank": 3,
-      "eloRank": 4,
+      "eloRank": 3,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgVVswhULfXGK6vDJRLqz0ihBxPaxCftpcA="
@@ -4449,9 +4449,9 @@
       "team": "KOI / MKOI",
       "role": "ADC",
       "profileIconId": 588,
-      "tier": "MASTER",
+      "tier": "DIAMOND",
       "division": "I",
-      "lp": 94,
+      "lp": 75,
       "wins": 81,
       "losses": 36,
       "winrate": 69.2,
@@ -5326,8 +5326,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "MASTER I (94 LP)",
-      "analystSummary": "Supa: MASTER I 94 LP · 20 partidas consultadas · 69.2% WR · KDA medio 3.5.",
+      "statusBadge": "DIAMOND I (75 LP)",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 20 partidas consultadas · 69.2% WR · KDA medio 3.5.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -6552,10 +6552,19 @@
           "wins": 81,
           "losses": 36,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1796587534639,
+          "tier": "DIAMOND",
+          "division": "I",
+          "lp": 75,
+          "wins": 81,
+          "losses": 36,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 4,
-      "eloRank": 2,
+      "eloRank": 4,
       "remakeLossMatchIds": []
     },
     {
