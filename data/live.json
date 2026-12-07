@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T17:20:39.652Z",
-  "syncedAt": "2026-12-07T17:20:39.652Z",
+  "generatedAt": "2026-12-07T17:35:41.888Z",
+  "syncedAt": "2026-12-07T17:35:41.888Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3936,11 +3936,11 @@
       "losses": 2,
       "winrate": 86.7,
       "streak": -2,
-      "avgKda": 4.1,
-      "avgKills": 8.3,
-      "avgDeaths": 3.3,
-      "avgAssists": 3.5,
-      "avgCsPerMin": 7.5,
+      "avgKda": 4.7,
+      "avgKills": 9.8,
+      "avgDeaths": 4,
+      "avgAssists": 4.2,
+      "avgCsPerMin": 7.1,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3981,19 +3981,6 @@
           "assists": 8,
           "kda": 5.4,
           "csPerMin": 7.3
-        },
-        {
-          "championName": "Sylas",
-          "championId": "517",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 1,
-          "deaths": 0,
-          "assists": 0,
-          "kda": 1,
-          "csPerMin": 9.6
         },
         {
           "championName": "Rumble",
@@ -4193,43 +4180,10 @@
             3916
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVB9wNM6r5AJwhwNKpEqrUo94EfbAzFTiE=",
-          "gameCreation": 1791394298000,
-          "gameDurationSeconds": 257,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Sylas",
-          "championId": "517",
-          "champLevel": 5,
-          "role": "MID",
-          "kills": 1,
-          "deaths": 0,
-          "assists": 0,
-          "kda": 1,
-          "cs": 41,
-          "csPerMin": 9.6,
-          "killParticipationPct": 0,
-          "damageDealt": 1254,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerTeleport"
-          ],
-          "items": [
-            2031,
-            1052,
-            1082,
-            1056
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "EMERALD I (75 LP)",
-      "analystSummary": "Jojopyun: EMERALD I 75 LP · 6 partidas consultadas · 86.7% WR · KDA medio 4.1.",
+      "analystSummary": "Jojopyun: EMERALD I 75 LP · 5 partidas consultadas · 86.7% WR · KDA medio 4.7.",
       "snapshots": [
         {
           "timestamp": 1791395167103,
