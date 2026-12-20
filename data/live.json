@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:40:33.488Z",
-  "syncedAt": "2026-12-20T22:40:33.488Z",
+  "generatedAt": "2026-12-20T23:15:27.931Z",
+  "syncedAt": "2026-12-20T23:15:27.931Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -24,10 +24,10 @@
       "winrate": 69.3,
       "streak": 1,
       "avgKda": 2.7,
-      "avgKills": 5.8,
+      "avgKills": 6.1,
       "avgDeaths": 4.4,
-      "avgAssists": 5.9,
-      "avgCsPerMin": 6,
+      "avgAssists": 5.6,
+      "avgCsPerMin": 6.4,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -120,19 +120,6 @@
           "assists": 8,
           "kda": 2.5,
           "csPerMin": 6.7
-        },
-        {
-          "championName": "Vi",
-          "championId": "254",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 1,
-          "deaths": 4,
-          "assists": 10,
-          "kda": 2.8,
-          "csPerMin": 0.7
         },
         {
           "championName": "Ambessa",
@@ -673,43 +660,10 @@
             2503
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgX48zFXyLAKbVWunHmTbphfB23wlz8AS98=",
-          "gameCreation": 1792537188000,
-          "gameDurationSeconds": 1280,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Vi",
-          "championId": "254",
-          "champLevel": 13,
-          "role": "JUNGLE",
-          "kills": 1,
-          "deaths": 4,
-          "assists": 10,
-          "kda": 2.75,
-          "cs": 15,
-          "csPerMin": 0.7,
-          "killParticipationPct": 0,
-          "damageDealt": 6944,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            2021,
-            3133,
-            3078,
-            3047
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 75 LP · 16 partidas consultadas · 69.3% WR · KDA medio 2.7.",
+      "analystSummary": "Myrwn: DIAMOND I 75 LP · 15 partidas consultadas · 69.3% WR · KDA medio 2.7.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
