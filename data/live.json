@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-21T05:00:34.204Z",
-  "syncedAt": "2026-12-21T05:00:34.204Z",
+  "syncedAt": "2026-12-21T20:12:20.657Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
-  "status": "ok",
+  "status": "partial",
   "players": [
     {
       "id": "myrwn",
@@ -8259,12 +8259,14 @@
       "remakeLossMatchIds": []
     }
   ],
-  "errors": [],
+  "errors": [
+    "Alvaro: This operation was aborted"
+  ],
   "meta": {
     "team": "KOI / MKOI",
     "region": "NA",
     "accountCount": 5,
-    "successfulCount": 5,
+    "successfulCount": 4,
     "mcpTools": [
       "lol_get_summoner_profile",
       "lol_list_summoner_matches"
