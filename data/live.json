@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-21T05:00:34.204Z",
-  "syncedAt": "2026-12-21T20:48:41.698Z",
+  "syncedAt": "2026-12-21T20:58:24.348Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "partial",
@@ -8260,8 +8260,8 @@
     }
   ],
   "errors": [
-    "Jojopyun: This operation was aborted",
-    "Supa: This operation was aborted"
+    "Supa: This operation was aborted",
+    "Alvaro: OP.GG MCP HTTP 503: no available server\n"
   ],
   "meta": {
     "team": "KOI / MKOI",
