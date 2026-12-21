@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T22:50:40.377Z",
-  "syncedAt": "2026-12-21T22:50:40.378Z",
+  "generatedAt": "2026-12-21T23:00:49.783Z",
+  "syncedAt": "2026-12-21T23:00:49.783Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -23,11 +23,11 @@
       "losses": 27,
       "winrate": 69.3,
       "streak": 1,
-      "avgKda": 2.2,
-      "avgKills": 5.5,
+      "avgKda": 2.6,
+      "avgKills": 5.9,
       "avgDeaths": 4.5,
-      "avgAssists": 4.8,
-      "avgCsPerMin": 6.2,
+      "avgAssists": 5.6,
+      "avgCsPerMin": 6.3,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -106,6 +106,19 @@
           "deaths": 8,
           "assists": 8,
           "kda": 2.5,
+          "csPerMin": 6.7
+        },
+        {
+          "championName": "Ahri",
+          "championId": "103",
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "winrate": 100,
+          "kills": 11,
+          "deaths": 4,
+          "assists": 15,
+          "kda": 6.5,
           "csPerMin": 6.7
         },
         {
@@ -578,10 +591,44 @@
             3158
           ],
           "tags": []
+        },
+        {
+          "matchId": "eq3KyFixtgX9uRgOJmDTA_2o2cg-oM4VE_Fo431B_0o=",
+          "gameCreation": 1792622253000,
+          "gameDurationSeconds": 1591,
+          "queueType": "SOLORANKED",
+          "isRemake": false,
+          "win": true,
+          "championName": "Ahri",
+          "championId": "103",
+          "champLevel": 18,
+          "role": "TOP",
+          "kills": 11,
+          "deaths": 4,
+          "assists": 15,
+          "kda": 6.5,
+          "cs": 178,
+          "csPerMin": 6.7,
+          "killParticipationPct": 0,
+          "damageDealt": 36186,
+          "damagePct": 0,
+          "visionScore": 0,
+          "spells": [
+            "SummonerFlash",
+            "SummonerDot"
+          ],
+          "items": [
+            3116,
+            1033,
+            2503,
+            3158,
+            4629
+          ],
+          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 75 LP · 13 partidas consultadas · 69.3% WR · KDA medio 2.2.",
+      "analystSummary": "Myrwn: DIAMOND I 75 LP · 14 partidas consultadas · 69.3% WR · KDA medio 2.6.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
