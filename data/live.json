@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-21T05:00:34.204Z",
-  "syncedAt": "2026-12-21T21:54:00.907Z",
+  "syncedAt": "2026-12-21T21:55:35.311Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
-  "status": "partial",
+  "status": "ok",
   "players": [
     {
       "id": "myrwn",
@@ -8259,16 +8259,12 @@
       "remakeLossMatchIds": []
     }
   ],
-  "errors": [
-    "Elyoya: tools/call error: {\"code\":-32603,\"message\":\"HTTP request returned status code 500:\\n<html>\\r\\n<head><title>500 Internal Server Error</title></head>\\r\\n<body>\\r\\n<center><h1>500 Internal Server Error</h1></cente (truncated...)\\n\"}",
-    "Jojopyun: tools/call error: {\"code\":-32603,\"message\":\"HTTP request returned status code 502:\\n{\\\"type\\\":\\\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502/\\\",\\\" (truncated...)\\n\"}",
-    "Supa: This operation was aborted"
-  ],
+  "errors": [],
   "meta": {
     "team": "KOI / MKOI",
     "region": "NA",
     "accountCount": 5,
-    "successfulCount": 2,
+    "successfulCount": 5,
     "mcpTools": [
       "lol_get_summoner_profile",
       "lol_list_summoner_matches"
