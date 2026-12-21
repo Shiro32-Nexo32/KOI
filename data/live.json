@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-21T05:00:34.204Z",
-  "syncedAt": "2026-12-21T20:37:34.035Z",
+  "syncedAt": "2026-12-21T20:41:20.499Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "partial",
@@ -8260,14 +8260,13 @@
     }
   ],
   "errors": [
-    "Myrwn: This operation was aborted",
-    "Elyoya: This operation was aborted"
+    "Myrwn: This operation was aborted"
   ],
   "meta": {
     "team": "KOI / MKOI",
     "region": "NA",
     "accountCount": 5,
-    "successfulCount": 3,
+    "successfulCount": 4,
     "mcpTools": [
       "lol_get_summoner_profile",
       "lol_list_summoner_matches"
