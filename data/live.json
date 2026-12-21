@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-21T05:00:34.204Z",
-  "syncedAt": "2026-12-21T20:58:24.348Z",
+  "syncedAt": "2026-12-21T21:01:54.832Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
-  "status": "partial",
+  "status": "ok",
   "players": [
     {
       "id": "myrwn",
@@ -8259,15 +8259,12 @@
       "remakeLossMatchIds": []
     }
   ],
-  "errors": [
-    "Supa: This operation was aborted",
-    "Alvaro: OP.GG MCP HTTP 503: no available server\n"
-  ],
+  "errors": [],
   "meta": {
     "team": "KOI / MKOI",
     "region": "NA",
     "accountCount": 5,
-    "successfulCount": 3,
+    "successfulCount": 5,
     "mcpTools": [
       "lol_get_summoner_profile",
       "lol_list_summoner_matches"
