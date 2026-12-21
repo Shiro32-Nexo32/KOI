@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-21T05:00:34.204Z",
-  "syncedAt": "2026-12-21T20:41:20.499Z",
+  "syncedAt": "2026-12-21T20:48:41.698Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "partial",
@@ -8260,13 +8260,14 @@
     }
   ],
   "errors": [
-    "Myrwn: This operation was aborted"
+    "Jojopyun: This operation was aborted",
+    "Supa: This operation was aborted"
   ],
   "meta": {
     "team": "KOI / MKOI",
     "region": "NA",
     "accountCount": 5,
-    "successfulCount": 4,
+    "successfulCount": 3,
     "mcpTools": [
       "lol_get_summoner_profile",
       "lol_list_summoner_matches"
