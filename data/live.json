@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T23:40:35.322Z",
-  "syncedAt": "2026-12-21T23:40:35.322Z",
+  "generatedAt": "2026-12-26T23:55:52.033Z",
+  "syncedAt": "2026-12-26T23:55:52.034Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -24,9 +24,9 @@
       "winrate": 69.3,
       "streak": 1,
       "avgKda": 2.2,
-      "avgKills": 5.5,
-      "avgDeaths": 4.5,
-      "avgAssists": 4.8,
+      "avgKills": 5,
+      "avgDeaths": 4.3,
+      "avgAssists": 4.6,
       "avgCsPerMin": 6.2,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -94,19 +94,6 @@
           "assists": 9,
           "kda": 3.5,
           "csPerMin": 8.5
-        },
-        {
-          "championName": "Varus",
-          "championId": "110",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 12,
-          "deaths": 8,
-          "assists": 8,
-          "kda": 2.5,
-          "csPerMin": 6.7
         },
         {
           "championName": "Ambessa",
@@ -543,45 +530,10 @@
             1037
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVfKpYga0TIGXYBqhSxCQ81AdiIRU1p3QI=",
-          "gameCreation": 1793057574000,
-          "gameDurationSeconds": 2124,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Varus",
-          "championId": "110",
-          "champLevel": 20,
-          "role": "TOP",
-          "kills": 12,
-          "deaths": 8,
-          "assists": 8,
-          "kda": 2.5,
-          "cs": 237,
-          "csPerMin": 6.7,
-          "killParticipationPct": 0,
-          "damageDealt": 43834,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerExhaust"
-          ],
-          "items": [
-            6699,
-            1038,
-            3087,
-            3118,
-            6694,
-            3158
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 75 LP · 13 partidas consultadas · 69.3% WR · KDA medio 2.2.",
+      "analystSummary": "Myrwn: DIAMOND I 75 LP · 12 partidas consultadas · 69.3% WR · KDA medio 2.2.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
