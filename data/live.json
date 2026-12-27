@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T05:35:32.975Z",
-  "syncedAt": "2026-12-27T05:35:32.975Z",
+  "generatedAt": "2026-12-27T16:45:34.933Z",
+  "syncedAt": "2026-12-27T16:45:34.933Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -23,11 +23,11 @@
       "losses": 27,
       "winrate": 69.3,
       "streak": 1,
-      "avgKda": 2.2,
-      "avgKills": 5,
-      "avgDeaths": 4.3,
-      "avgAssists": 4.6,
-      "avgCsPerMin": 6.2,
+      "avgKda": 2.3,
+      "avgKills": 5.2,
+      "avgDeaths": 4.1,
+      "avgAssists": 4.7,
+      "avgCsPerMin": 6,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -107,19 +107,6 @@
           "assists": 4,
           "kda": 0.9,
           "csPerMin": 6.1
-        },
-        {
-          "championName": "Olaf",
-          "championId": "2",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 3,
-          "deaths": 6,
-          "assists": 3,
-          "kda": 1,
-          "csPerMin": 8.2
         }
       ],
       "recentMatches": [
@@ -495,45 +482,10 @@
             1058
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgUXxn4FjTIfkw1fHxoXEKBrutcEsi2Hpo0=",
-          "gameCreation": 1793118444000,
-          "gameDurationSeconds": 1872,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Olaf",
-          "championId": "2",
-          "champLevel": 18,
-          "role": "TOP",
-          "kills": 3,
-          "deaths": 6,
-          "assists": 3,
-          "kda": 1,
-          "cs": 256,
-          "csPerMin": 8.2,
-          "killParticipationPct": 0,
-          "damageDealt": 22056,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHaste"
-          ],
-          "items": [
-            3073,
-            6631,
-            3047,
-            2512,
-            2019,
-            1037
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 75 LP · 12 partidas consultadas · 69.3% WR · KDA medio 2.2.",
+      "analystSummary": "Myrwn: DIAMOND I 75 LP · 11 partidas consultadas · 69.3% WR · KDA medio 2.3.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
