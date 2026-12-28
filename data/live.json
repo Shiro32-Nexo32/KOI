@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T00:05:37.110Z",
-  "syncedAt": "2026-12-28T00:05:37.110Z",
+  "generatedAt": "2026-12-28T05:05:32.315Z",
+  "syncedAt": "2026-12-28T05:05:32.315Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3587,10 +3587,10 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.8,
+      "avgKda": 3.9,
       "avgKills": 7.1,
-      "avgDeaths": 6.1,
-      "avgAssists": 6.6,
+      "avgDeaths": 5.7,
+      "avgAssists": 6.1,
       "avgCsPerMin": 8.3,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -3632,19 +3632,6 @@
           "assists": 16,
           "kda": 1.5,
           "csPerMin": 7.7
-        },
-        {
-          "championName": "Jhin",
-          "championId": "202",
-          "games": 2,
-          "wins": 0,
-          "losses": 2,
-          "winrate": 0,
-          "kills": 10,
-          "deaths": 16,
-          "assists": 24,
-          "kda": 2.1,
-          "csPerMin": 8.1
         },
         {
           "championName": "Xayah",
@@ -3723,6 +3710,19 @@
           "assists": 1,
           "kda": 2.2,
           "csPerMin": 0.2
+        },
+        {
+          "championName": "Jhin",
+          "championId": "202",
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "winrate": 0,
+          "kills": 4,
+          "deaths": 4,
+          "assists": 9,
+          "kda": 3.3,
+          "csPerMin": 9
         },
         {
           "championName": "Varus",
@@ -4306,43 +4306,10 @@
             1036
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgW1cWC54Db42vO1d9OYiU9MKY0woG88mRg=",
-          "gameCreation": 1793162999000,
-          "gameDurationSeconds": 1828,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Jhin",
-          "championId": "202",
-          "champLevel": 15,
-          "role": "ADC",
-          "kills": 6,
-          "deaths": 12,
-          "assists": 15,
-          "kda": 1.75,
-          "cs": 218,
-          "csPerMin": 7.2,
-          "killParticipationPct": 0,
-          "damageDealt": 23046,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerExhaust",
-            "SummonerFlash"
-          ],
-          "items": [
-            3095,
-            3094,
-            6695,
-            3031
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 17 partidas consultadas · 69.2% WR · KDA medio 3.8.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 16 partidas consultadas · 69.2% WR · KDA medio 3.9.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -5601,10 +5568,10 @@
       "winrate": 70.8,
       "streak": 2,
       "avgKda": 4.8,
-      "avgKills": 3.9,
-      "avgDeaths": 6.1,
-      "avgAssists": 14.3,
-      "avgCsPerMin": 0.9,
+      "avgKills": 4.1,
+      "avgDeaths": 6,
+      "avgAssists": 13.8,
+      "avgCsPerMin": 0.8,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -5623,14 +5590,14 @@
         {
           "championName": "Alistar",
           "championId": "12",
-          "games": 3,
+          "games": 2,
           "wins": 2,
-          "losses": 1,
-          "winrate": 66.7,
-          "kills": 5,
-          "deaths": 10,
-          "assists": 52,
-          "kda": 5.7,
+          "losses": 0,
+          "winrate": 100,
+          "kills": 4,
+          "deaths": 3,
+          "assists": 29,
+          "kda": 11,
           "csPerMin": 1.1
         },
         {
@@ -6338,44 +6305,10 @@
             3111
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgW1cWC54Db42vO1d9OYiU9MKY0woG88mRg=",
-          "gameCreation": 1793162999000,
-          "gameDurationSeconds": 1828,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Alistar",
-          "championId": "12",
-          "champLevel": 12,
-          "role": "SUPPORT",
-          "kills": 1,
-          "deaths": 7,
-          "assists": 23,
-          "kda": 3.43,
-          "cs": 30,
-          "csPerMin": 1,
-          "killParticipationPct": 0,
-          "damageDealt": 6607,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3876,
-            3109,
-            3190,
-            3009,
-            3050
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 18 partidas consultadas · 70.8% WR · KDA medio 4.8.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 17 partidas consultadas · 70.8% WR · KDA medio 4.8.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
