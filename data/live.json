@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T05:05:32.315Z",
-  "syncedAt": "2026-12-28T05:05:32.315Z",
+  "generatedAt": "2026-12-28T05:40:32.379Z",
+  "syncedAt": "2026-12-28T05:40:32.379Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -5567,24 +5567,24 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 4.8,
-      "avgKills": 4.1,
-      "avgDeaths": 6,
-      "avgAssists": 13.8,
-      "avgCsPerMin": 0.8,
+      "avgKda": 5.1,
+      "avgKills": 3.9,
+      "avgDeaths": 5.9,
+      "avgAssists": 14.6,
+      "avgCsPerMin": 0.9,
       "avgKillParticipationPct": 0,
       "champions": [
         {
           "championName": "Lee Sin",
           "championId": "64",
-          "games": 5,
+          "games": 4,
           "wins": 2,
-          "losses": 3,
-          "winrate": 40,
-          "kills": 51,
-          "deaths": 31,
-          "assists": 33,
-          "kda": 2.7,
+          "losses": 2,
+          "winrate": 50,
+          "kills": 44,
+          "deaths": 23,
+          "assists": 31,
+          "kda": 3.3,
           "csPerMin": 0.4
         },
         {
@@ -6270,45 +6270,10 @@
             3114
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgUU6WIjeCzCX7lW1yW8HEeyRZnKoy9N0tg=",
-          "gameCreation": 1793165191000,
-          "gameDurationSeconds": 1652,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Lee Sin",
-          "championId": "64",
-          "champLevel": 13,
-          "role": "JUNGLE",
-          "kills": 7,
-          "deaths": 8,
-          "assists": 2,
-          "kda": 1.13,
-          "cs": 4,
-          "csPerMin": 0.1,
-          "killParticipationPct": 0,
-          "damageDealt": 16915,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            1028,
-            6333,
-            6692,
-            2021,
-            1037,
-            3111
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 17 partidas consultadas · 70.8% WR · KDA medio 4.8.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 16 partidas consultadas · 70.8% WR · KDA medio 5.1.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
