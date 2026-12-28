@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T05:40:32.379Z",
-  "syncedAt": "2026-12-28T05:40:32.379Z",
+  "generatedAt": "2026-12-28T17:00:34.879Z",
+  "syncedAt": "2026-12-28T17:00:34.879Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3587,11 +3587,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.9,
-      "avgKills": 7.1,
-      "avgDeaths": 5.7,
-      "avgAssists": 6.1,
-      "avgCsPerMin": 8.3,
+      "avgKda": 4.1,
+      "avgKills": 7.5,
+      "avgDeaths": 5.9,
+      "avgAssists": 6.5,
+      "avgCsPerMin": 8.2,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3736,19 +3736,6 @@
           "assists": 9,
           "kda": 2,
           "csPerMin": 8.1
-        },
-        {
-          "championName": "Ezreal",
-          "championId": "81",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 1,
-          "deaths": 3,
-          "assists": 0,
-          "kda": 0.3,
-          "csPerMin": 9.6
         }
       ],
       "recentMatches": [
@@ -4272,44 +4259,10 @@
             6675
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgX4OSvNMpTD5vKQn6YKbQ6fE6fGjrutRxU=",
-          "gameCreation": 1793206527000,
-          "gameDurationSeconds": 1346,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Ezreal",
-          "championId": "81",
-          "champLevel": 12,
-          "role": "ADC",
-          "kills": 1,
-          "deaths": 3,
-          "assists": 0,
-          "kda": 0.33,
-          "cs": 215,
-          "csPerMin": 9.6,
-          "killParticipationPct": 0,
-          "damageDealt": 7462,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerExhaust",
-            "SummonerFlash"
-          ],
-          "items": [
-            1086,
-            2031,
-            3078,
-            3042,
-            1036
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 16 partidas consultadas · 69.2% WR · KDA medio 3.9.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 15 partidas consultadas · 69.2% WR · KDA medio 4.1.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
