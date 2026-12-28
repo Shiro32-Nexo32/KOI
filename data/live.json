@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T17:00:34.879Z",
-  "syncedAt": "2026-12-28T17:00:34.879Z",
+  "generatedAt": "2026-12-28T17:20:30.813Z",
+  "syncedAt": "2026-12-28T17:20:30.813Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1274,24 +1274,24 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 5.1,
-      "avgKills": 8.1,
-      "avgDeaths": 4.5,
-      "avgAssists": 9.3,
+      "avgKda": 4.5,
+      "avgKills": 8.2,
+      "avgDeaths": 4.7,
+      "avgAssists": 9.2,
       "avgCsPerMin": 1.2,
       "avgKillParticipationPct": 0,
       "champions": [
         {
           "championName": "Qiyana",
           "championId": "246",
-          "games": 3,
-          "wins": 3,
+          "games": 2,
+          "wins": 2,
           "losses": 0,
           "winrate": 100,
-          "kills": 27,
-          "deaths": 5,
-          "assists": 19,
-          "kda": 9.2,
+          "kills": 21,
+          "deaths": 4,
+          "assists": 9,
+          "kda": 7.5,
           "csPerMin": 0.7
         },
         {
@@ -2117,45 +2117,10 @@
             3158
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgWyZRq1vQzxG7So1fspXDGYItcU7odUIK0=",
-          "gameCreation": 1793207310000,
-          "gameDurationSeconds": 1693,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Qiyana",
-          "championId": "246",
-          "champLevel": 17,
-          "role": "JUNGLE",
-          "kills": 6,
-          "deaths": 1,
-          "assists": 10,
-          "kda": 16,
-          "cs": 19,
-          "csPerMin": 0.7,
-          "killParticipationPct": 0,
-          "damageDealt": 22372,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            3179,
-            2055,
-            3158,
-            3036,
-            6699,
-            2520
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 20 partidas consultadas · 68.1% WR · KDA medio 5.1.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 19 partidas consultadas · 68.1% WR · KDA medio 4.5.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -3409,7 +3374,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 3,
+      "formRank": 4,
       "eloRank": 2,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
@@ -5498,7 +5463,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 4,
+      "formRank": 3,
       "eloRank": 3,
       "remakeLossMatchIds": []
     },
