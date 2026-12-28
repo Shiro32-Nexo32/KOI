@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T19:00:37.378Z",
-  "syncedAt": "2026-12-27T19:00:37.378Z",
+  "generatedAt": "2026-12-28T00:05:37.110Z",
+  "syncedAt": "2026-12-28T00:05:37.110Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -24,10 +24,10 @@
       "winrate": 69.3,
       "streak": 1,
       "avgKda": 2.7,
-      "avgKills": 4.8,
-      "avgDeaths": 5.2,
-      "avgAssists": 7.2,
-      "avgCsPerMin": 6.3,
+      "avgKills": 3.2,
+      "avgDeaths": 4.8,
+      "avgAssists": 7.4,
+      "avgCsPerMin": 6.4,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -68,19 +68,6 @@
           "assists": 9,
           "kda": 3.5,
           "csPerMin": 8.5
-        },
-        {
-          "championName": "Pantheon",
-          "championId": "80",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 13,
-          "deaths": 7,
-          "assists": 6,
-          "kda": 2.7,
-          "csPerMin": 6
         },
         {
           "championName": "Ambessa",
@@ -265,45 +252,10 @@
             3047
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVsfRrCHW_SZG1P4qjCv9-zUURor9k9Cyg=",
-          "gameCreation": 1793143952000,
-          "gameDurationSeconds": 1811,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Pantheon",
-          "championId": "80",
-          "champLevel": 18,
-          "role": "TOP",
-          "kills": 13,
-          "deaths": 7,
-          "assists": 6,
-          "kda": 2.71,
-          "cs": 182,
-          "csPerMin": 6,
-          "killParticipationPct": 0,
-          "damageDealt": 37215,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerDot"
-          ],
-          "items": [
-            6699,
-            3134,
-            2520,
-            1055,
-            3158,
-            3814
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 75 LP · 6 partidas consultadas · 69.3% WR · KDA medio 2.7.",
+      "analystSummary": "Myrwn: DIAMOND I 75 LP · 5 partidas consultadas · 69.3% WR · KDA medio 2.7.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
@@ -3635,11 +3587,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.7,
-      "avgKills": 6.7,
-      "avgDeaths": 6,
-      "avgAssists": 6.9,
-      "avgCsPerMin": 7.8,
+      "avgKda": 3.8,
+      "avgKills": 7.1,
+      "avgDeaths": 6.1,
+      "avgAssists": 6.6,
+      "avgCsPerMin": 8.3,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3797,19 +3749,6 @@
           "assists": 0,
           "kda": 0.3,
           "csPerMin": 9.6
-        },
-        {
-          "championName": "Alistar",
-          "championId": "12",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 0,
-          "deaths": 5,
-          "assists": 13,
-          "kda": 2.6,
-          "csPerMin": 0.6
         }
       ],
       "recentMatches": [
@@ -4400,44 +4339,10 @@
             3031
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgU9qvXLfvxRkHsC2ezEthjswtRQIJJf9fA=",
-          "gameCreation": 1793144452000,
-          "gameDurationSeconds": 1665,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Alistar",
-          "championId": "12",
-          "champLevel": 12,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 5,
-          "assists": 13,
-          "kda": 2.6,
-          "cs": 17,
-          "csPerMin": 0.6,
-          "killParticipationPct": 0,
-          "damageDealt": 6428,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerHeal",
-            "SummonerFlash"
-          ],
-          "items": [
-            3869,
-            3109,
-            3190,
-            1033,
-            3009
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 18 partidas consultadas · 69.2% WR · KDA medio 3.7.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 17 partidas consultadas · 69.2% WR · KDA medio 3.8.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
