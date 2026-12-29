@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:10:56.126Z",
-  "syncedAt": "2026-12-29T11:10:56.126Z",
+  "generatedAt": "2026-12-29T16:15:39.893Z",
+  "syncedAt": "2026-12-29T16:15:39.893Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3266,7 +3266,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 4,
+      "formRank": 3,
       "eloRank": 1,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
@@ -3444,11 +3444,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 4.3,
+      "avgKda": 3.2,
       "avgKills": 7.3,
-      "avgDeaths": 5.8,
-      "avgAssists": 6,
-      "avgCsPerMin": 8.1,
+      "avgDeaths": 6.2,
+      "avgAssists": 5.7,
+      "avgCsPerMin": 8,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3515,19 +3515,6 @@
           "assists": 7,
           "kda": 3.2,
           "csPerMin": 8.8
-        },
-        {
-          "championName": "Tristana",
-          "championId": "18",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 7,
-          "deaths": 1,
-          "assists": 10,
-          "kda": 17,
-          "csPerMin": 9.8
         },
         {
           "championName": "Ziggs",
@@ -3985,45 +3972,10 @@
             6673
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXSCVSL3_vcDmN6Vt-_b430LTvA_K24D2s=",
-          "gameCreation": 1793288712000,
-          "gameDurationSeconds": 1583,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Tristana",
-          "championId": "18",
-          "champLevel": 16,
-          "role": "ADC",
-          "kills": 7,
-          "deaths": 1,
-          "assists": 10,
-          "kda": 17,
-          "cs": 259,
-          "csPerMin": 9.8,
-          "killParticipationPct": 0,
-          "damageDealt": 22136,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerExhaust",
-            "SummonerFlash"
-          ],
-          "items": [
-            3031,
-            3032,
-            3140,
-            3033,
-            6675,
-            1086
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 13 partidas consultadas · 69.2% WR · KDA medio 4.3.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 12 partidas consultadas · 69.2% WR · KDA medio 3.2.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -5259,7 +5211,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 3,
+      "formRank": 4,
       "eloRank": 2,
       "remakeLossMatchIds": []
     },
