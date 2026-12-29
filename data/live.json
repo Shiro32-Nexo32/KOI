@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:15:39.893Z",
-  "syncedAt": "2026-12-29T16:15:39.893Z",
+  "generatedAt": "2026-12-29T16:50:32.656Z",
+  "syncedAt": "2026-12-29T16:50:32.656Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3444,10 +3444,10 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.2,
-      "avgKills": 7.3,
-      "avgDeaths": 6.2,
-      "avgAssists": 5.7,
+      "avgKda": 3.3,
+      "avgKills": 7.1,
+      "avgDeaths": 5.9,
+      "avgAssists": 5,
       "avgCsPerMin": 8,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -3476,19 +3476,6 @@
           "assists": 8,
           "kda": 2,
           "csPerMin": 8.8
-        },
-        {
-          "championName": "Aphelios",
-          "championId": "523",
-          "games": 2,
-          "wins": 0,
-          "losses": 2,
-          "winrate": 0,
-          "kills": 11,
-          "deaths": 18,
-          "assists": 16,
-          "kda": 1.5,
-          "csPerMin": 7.7
         },
         {
           "championName": "Xayah",
@@ -3528,6 +3515,19 @@
           "assists": 8,
           "kda": 2.8,
           "csPerMin": 10
+        },
+        {
+          "championName": "Aphelios",
+          "championId": "523",
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "winrate": 0,
+          "kills": 1,
+          "deaths": 9,
+          "assists": 3,
+          "kda": 0.4,
+          "csPerMin": 6.8
         },
         {
           "championName": "Lee Sin",
@@ -3938,44 +3938,10 @@
             1036
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgUyAMka2pYA5HudE3l-9QcGeG5Ohy3lWR4=",
-          "gameCreation": 1793291053000,
-          "gameDurationSeconds": 1896,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Aphelios",
-          "championId": "523",
-          "champLevel": 16,
-          "role": "ADC",
-          "kills": 10,
-          "deaths": 9,
-          "assists": 13,
-          "kda": 2.56,
-          "cs": 272,
-          "csPerMin": 8.6,
-          "killParticipationPct": 0,
-          "damageDealt": 32740,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerHaste",
-            "SummonerFlash"
-          ],
-          "items": [
-            3036,
-            3026,
-            6676,
-            3031,
-            6673
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 12 partidas consultadas · 69.2% WR · KDA medio 3.2.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 11 partidas consultadas · 69.2% WR · KDA medio 3.3.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
