@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:57:55.437Z",
-  "syncedAt": "2026-12-29T17:57:55.437Z",
+  "generatedAt": "2026-12-29T18:30:35.377Z",
+  "syncedAt": "2026-12-29T18:30:35.377Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3172,7 +3172,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 3,
+      "formRank": 4,
       "eloRank": 1,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
@@ -3350,10 +3350,10 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.3,
-      "avgKills": 7.4,
-      "avgDeaths": 6.1,
-      "avgAssists": 4.6,
+      "avgKda": 3.6,
+      "avgKills": 8.1,
+      "avgDeaths": 6.3,
+      "avgAssists": 5.1,
       "avgCsPerMin": 7.8,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -3369,19 +3369,6 @@
           "assists": 13,
           "kda": 1.4,
           "csPerMin": 8.2
-        },
-        {
-          "championName": "Kai'Sa",
-          "championId": "145",
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "winrate": 50,
-          "kills": 14,
-          "deaths": 11,
-          "assists": 8,
-          "kda": 2,
-          "csPerMin": 8.8
         },
         {
           "championName": "Xayah",
@@ -3408,6 +3395,19 @@
           "assists": 7,
           "kda": 3.2,
           "csPerMin": 8.8
+        },
+        {
+          "championName": "Kai'Sa",
+          "championId": "145",
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "winrate": 100,
+          "kills": 13,
+          "deaths": 7,
+          "assists": 8,
+          "kda": 3,
+          "csPerMin": 9.4
         },
         {
           "championName": "Ziggs",
@@ -3762,45 +3762,10 @@
             3091
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVxt509kRsUiWtOl1oQEMoIisBKF3kRhh8=",
-          "gameCreation": 1793296810000,
-          "gameDurationSeconds": 1037,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Kai'Sa",
-          "championId": "145",
-          "champLevel": 10,
-          "role": "ADC",
-          "kills": 1,
-          "deaths": 4,
-          "assists": 0,
-          "kda": 0.25,
-          "cs": 142,
-          "csPerMin": 8.2,
-          "killParticipationPct": 0,
-          "damageDealt": 5235,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerExhaust",
-            "SummonerFlash"
-          ],
-          "items": [
-            6672,
-            2031,
-            1086,
-            1083,
-            1037,
-            1042
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 10 partidas consultadas · 69.2% WR · KDA medio 3.3.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 9 partidas consultadas · 69.2% WR · KDA medio 3.6.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -5036,7 +5001,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 4,
+      "formRank": 3,
       "eloRank": 2,
       "remakeLossMatchIds": []
     },
