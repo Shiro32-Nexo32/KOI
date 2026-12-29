@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:40:39.934Z",
-  "syncedAt": "2026-12-29T02:40:39.934Z",
+  "generatedAt": "2026-12-29T03:15:52.036Z",
+  "syncedAt": "2026-12-29T03:15:52.036Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1274,11 +1274,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 4.4,
-      "avgKills": 8,
-      "avgDeaths": 4.8,
-      "avgAssists": 9.6,
-      "avgCsPerMin": 1.3,
+      "avgKda": 4.5,
+      "avgKills": 7.8,
+      "avgDeaths": 4.7,
+      "avgAssists": 9.4,
+      "avgCsPerMin": 1.2,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1306,19 +1306,6 @@
           "assists": 24,
           "kda": 3.5,
           "csPerMin": 1.9
-        },
-        {
-          "championName": "Jayce",
-          "championId": "126",
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "winrate": 50,
-          "kills": 26,
-          "deaths": 9,
-          "assists": 23,
-          "kda": 5.4,
-          "csPerMin": 2.5
         },
         {
           "championName": "Locke",
@@ -1397,6 +1384,19 @@
           "assists": 10,
           "kda": 3,
           "csPerMin": 2.2
+        },
+        {
+          "championName": "Jayce",
+          "championId": "126",
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "winrate": 100,
+          "kills": 14,
+          "deaths": 2,
+          "assists": 9,
+          "kda": 11.5,
+          "csPerMin": 3.2
         },
         {
           "championName": "Rengar",
@@ -2047,45 +2047,10 @@
             6676
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXO6QrGpI2XcYK2qt_Bv_LxUH5h2DT5nw8=",
-          "gameCreation": 1793242088000,
-          "gameDurationSeconds": 1987,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Jayce",
-          "championId": "126",
-          "champLevel": 18,
-          "role": "JUNGLE",
-          "kills": 12,
-          "deaths": 7,
-          "assists": 14,
-          "kda": 3.71,
-          "cs": 58,
-          "csPerMin": 1.8,
-          "killParticipationPct": 0,
-          "damageDealt": 41327,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            6694,
-            2517,
-            3179,
-            2520,
-            6699,
-            3142
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 18 partidas consultadas · 68.1% WR · KDA medio 4.4.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 17 partidas consultadas · 68.1% WR · KDA medio 4.5.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
