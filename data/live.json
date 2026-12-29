@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T17:20:30.813Z",
-  "syncedAt": "2026-12-28T17:20:30.813Z",
+  "generatedAt": "2026-12-29T02:05:33.246Z",
+  "syncedAt": "2026-12-29T02:05:33.246Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1274,26 +1274,13 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 4.5,
-      "avgKills": 8.2,
-      "avgDeaths": 4.7,
-      "avgAssists": 9.2,
-      "avgCsPerMin": 1.2,
+      "avgKda": 4.4,
+      "avgKills": 8,
+      "avgDeaths": 4.8,
+      "avgAssists": 9.6,
+      "avgCsPerMin": 1.3,
       "avgKillParticipationPct": 0,
       "champions": [
-        {
-          "championName": "Qiyana",
-          "championId": "246",
-          "games": 2,
-          "wins": 2,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 21,
-          "deaths": 4,
-          "assists": 9,
-          "kda": 7.5,
-          "csPerMin": 0.7
-        },
         {
           "championName": "Alistar",
           "championId": "12",
@@ -1384,6 +1371,19 @@
           "assists": 18,
           "kda": 4.3,
           "csPerMin": 2.4
+        },
+        {
+          "championName": "Qiyana",
+          "championId": "246",
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "winrate": 100,
+          "kills": 10,
+          "deaths": 2,
+          "assists": 7,
+          "kda": 8.5,
+          "csPerMin": 0.7
         },
         {
           "championName": "Jax",
@@ -2082,45 +2082,10 @@
             3142
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVdbRrfnvePXjp91ztRkpCSdg2NFOXFDrk=",
-          "gameCreation": 1793239470000,
-          "gameDurationSeconds": 1500,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Qiyana",
-          "championId": "246",
-          "champLevel": 16,
-          "role": "JUNGLE",
-          "kills": 11,
-          "deaths": 2,
-          "assists": 2,
-          "kda": 6.5,
-          "cs": 17,
-          "csPerMin": 0.7,
-          "killParticipationPct": 0,
-          "damageDealt": 21056,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            2055,
-            6699,
-            3814,
-            3035,
-            2520,
-            3158
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 19 partidas consultadas · 68.1% WR · KDA medio 4.5.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 18 partidas consultadas · 68.1% WR · KDA medio 4.4.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
