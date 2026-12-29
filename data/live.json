@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:55:28.514Z",
-  "syncedAt": "2026-12-29T17:55:28.514Z",
+  "generatedAt": "2026-12-29T17:57:55.437Z",
+  "syncedAt": "2026-12-29T17:57:55.437Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -5058,9 +5058,9 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 5.4,
+      "avgKda": 5.8,
       "avgKills": 2.5,
-      "avgDeaths": 5.8,
+      "avgDeaths": 5.4,
       "avgAssists": 14.4,
       "avgCsPerMin": 1,
       "avgKillParticipationPct": 0,
@@ -5128,19 +5128,6 @@
           "deaths": 5,
           "assists": 18,
           "kda": 3.8,
-          "csPerMin": 0.9
-        },
-        {
-          "championName": "Nautilus",
-          "championId": "111",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 2,
-          "deaths": 11,
-          "assists": 15,
-          "kda": 1.5,
           "csPerMin": 0.9
         },
         {
@@ -5576,45 +5563,10 @@
             3067
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXWClDCjMURnGvxJXA9rdLGLCU4h0plOIM=",
-          "gameCreation": 1793296068000,
-          "gameDurationSeconds": 1984,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Nautilus",
-          "championId": "111",
-          "champLevel": 13,
-          "role": "SUPPORT",
-          "kills": 2,
-          "deaths": 11,
-          "assists": 15,
-          "kda": 1.55,
-          "cs": 29,
-          "csPerMin": 0.9,
-          "killParticipationPct": 0,
-          "damageDealt": 9785,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            3190,
-            3109,
-            3111,
-            2525,
-            2022
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 12 partidas consultadas · 70.8% WR · KDA medio 5.4.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 11 partidas consultadas · 70.8% WR · KDA medio 5.8.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
