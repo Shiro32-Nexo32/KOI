@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T04:07:45.755Z",
-  "syncedAt": "2026-12-29T04:07:45.756Z",
+  "generatedAt": "2026-12-29T11:10:56.126Z",
+  "syncedAt": "2026-12-29T11:10:56.126Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -18,7 +18,7 @@
       "profileIconId": 588,
       "tier": "DIAMOND",
       "division": "I",
-      "lp": 75,
+      "lp": 25,
       "wins": 61,
       "losses": 27,
       "winrate": 69.3,
@@ -254,8 +254,8 @@
           "tags": []
         }
       ],
-      "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 75 LP · 5 partidas consultadas · 69.3% WR · KDA medio 2.7.",
+      "statusBadge": "DIAMOND I (25 LP)",
+      "analystSummary": "Myrwn: DIAMOND I 25 LP · 5 partidas consultadas · 69.3% WR · KDA medio 2.7.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
@@ -1246,10 +1246,19 @@
           "wins": 61,
           "losses": 27,
           "note": "Sincronización automática desde OP.GG"
+        },
+        {
+          "timestamp": 1798542646793,
+          "tier": "DIAMOND",
+          "division": "I",
+          "lp": 25,
+          "wins": 61,
+          "losses": 27,
+          "note": "Sincronización automática desde OP.GG"
         }
       ],
       "formRank": 5,
-      "eloRank": 1,
+      "eloRank": 4,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgUoI52Qb4ARj6Ux_dZ3PnnX1CYje9_XOas=",
@@ -3258,7 +3267,7 @@
         }
       ],
       "formRank": 4,
-      "eloRank": 2,
+      "eloRank": 1,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
         "eq3KyFixtgVVswhULfXGK6vDJRLqz0ihBxPaxCftpcA="
@@ -5251,7 +5260,7 @@
         }
       ],
       "formRank": 3,
-      "eloRank": 3,
+      "eloRank": 2,
       "remakeLossMatchIds": []
     },
     {
@@ -7170,7 +7179,7 @@
         }
       ],
       "formRank": 2,
-      "eloRank": 4,
+      "eloRank": 3,
       "remakeLossMatchIds": []
     }
   ],
