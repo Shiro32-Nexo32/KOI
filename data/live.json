@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T18:30:35.377Z",
-  "syncedAt": "2026-12-29T18:30:35.377Z",
+  "generatedAt": "2026-12-29T19:05:31.818Z",
+  "syncedAt": "2026-12-29T19:05:31.818Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3350,11 +3350,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.6,
-      "avgKills": 8.1,
+      "avgKda": 3.7,
+      "avgKills": 7.5,
       "avgDeaths": 6.3,
-      "avgAssists": 5.1,
-      "avgCsPerMin": 7.8,
+      "avgAssists": 4.8,
+      "avgCsPerMin": 7.6,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3395,19 +3395,6 @@
           "assists": 7,
           "kda": 3.2,
           "csPerMin": 8.8
-        },
-        {
-          "championName": "Kai'Sa",
-          "championId": "145",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 13,
-          "deaths": 7,
-          "assists": 8,
-          "kda": 3,
-          "csPerMin": 9.4
         },
         {
           "championName": "Ziggs",
@@ -3728,44 +3715,10 @@
             1018
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXHZuMSQE_tloHg_QSPDEaoro83c3muzQQ=",
-          "gameCreation": 1793299203000,
-          "gameDurationSeconds": 1942,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Kai'Sa",
-          "championId": "145",
-          "champLevel": 17,
-          "role": "ADC",
-          "kills": 13,
-          "deaths": 7,
-          "assists": 8,
-          "kda": 3,
-          "cs": 304,
-          "csPerMin": 9.4,
-          "killParticipationPct": 0,
-          "damageDealt": 40147,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerBarrier",
-            "SummonerFlash"
-          ],
-          "items": [
-            6672,
-            3124,
-            3302,
-            3072,
-            3091
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 9 partidas consultadas · 69.2% WR · KDA medio 3.6.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 8 partidas consultadas · 69.2% WR · KDA medio 3.7.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
