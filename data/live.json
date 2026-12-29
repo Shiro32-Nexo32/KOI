@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:10:35.215Z",
-  "syncedAt": "2026-12-29T20:10:35.215Z",
+  "generatedAt": "2026-12-29T21:50:37.632Z",
+  "syncedAt": "2026-12-29T21:50:37.633Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1190,10 +1190,10 @@
       "winrate": 68.1,
       "streak": 1,
       "avgKda": 4,
-      "avgKills": 7.1,
-      "avgDeaths": 4.9,
-      "avgAssists": 9.4,
-      "avgCsPerMin": 1.1,
+      "avgKills": 6.6,
+      "avgDeaths": 4.8,
+      "avgAssists": 9.5,
+      "avgCsPerMin": 1.2,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1338,19 +1338,6 @@
           "assists": 0,
           "kda": 0,
           "csPerMin": 0
-        },
-        {
-          "championName": "Xin Zhao",
-          "championId": "5",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 13,
-          "deaths": 7,
-          "assists": 8,
-          "kda": 3,
-          "csPerMin": 0.4
         }
       ],
       "recentMatches": [
@@ -1832,45 +1819,10 @@
             2421
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgUMdKClXPUgjcu8Lf3WXiInpZ5jRY55vH0=",
-          "gameCreation": 1793309352000,
-          "gameDurationSeconds": 1887,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Xin Zhao",
-          "championId": "5",
-          "champLevel": 17,
-          "role": "JUNGLE",
-          "kills": 13,
-          "deaths": 7,
-          "assists": 8,
-          "kda": 3,
-          "cs": 14,
-          "csPerMin": 0.4,
-          "killParticipationPct": 0,
-          "damageDealt": 33547,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            3748,
-            2055,
-            3071,
-            3047,
-            2501,
-            3078
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 15 partidas consultadas · 68.1% WR · KDA medio 4.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 14 partidas consultadas · 68.1% WR · KDA medio 4.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
