@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:05:33.246Z",
-  "syncedAt": "2026-12-29T02:05:33.246Z",
+  "generatedAt": "2026-12-29T02:40:39.934Z",
+  "syncedAt": "2026-12-29T02:40:39.934Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3518,10 +3518,10 @@
       "winrate": 69.2,
       "streak": 1,
       "avgKda": 4.1,
-      "avgKills": 7.5,
+      "avgKills": 7.3,
       "avgDeaths": 5.9,
-      "avgAssists": 6.5,
-      "avgCsPerMin": 8.2,
+      "avgAssists": 6.2,
+      "avgCsPerMin": 8.1,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3601,19 +3601,6 @@
           "assists": 10,
           "kda": 17,
           "csPerMin": 9.8
-        },
-        {
-          "championName": "Sivir",
-          "championId": "15",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 11,
-          "deaths": 5,
-          "assists": 10,
-          "kda": 4.2,
-          "csPerMin": 9.5
         },
         {
           "championName": "Ziggs",
@@ -4154,45 +4141,10 @@
             4633
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXMswEuT4oLlcrfISJ611f3EYbLjfJTZes=",
-          "gameCreation": 1793241122000,
-          "gameDurationSeconds": 1409,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Sivir",
-          "championId": "15",
-          "champLevel": 14,
-          "role": "ADC",
-          "kills": 11,
-          "deaths": 5,
-          "assists": 10,
-          "kda": 4.2,
-          "cs": 222,
-          "csPerMin": 9.5,
-          "killParticipationPct": 0,
-          "damageDealt": 37704,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerExhaust",
-            "SummonerFlash"
-          ],
-          "items": [
-            3031,
-            3032,
-            3155,
-            1086,
-            3033,
-            6675
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 15 partidas consultadas · 69.2% WR · KDA medio 4.1.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 14 partidas consultadas · 69.2% WR · KDA medio 4.1.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -5450,10 +5402,10 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 5.1,
+      "avgKda": 5,
       "avgKills": 3.9,
-      "avgDeaths": 5.9,
-      "avgAssists": 14.6,
+      "avgDeaths": 6,
+      "avgAssists": 14.3,
       "avgCsPerMin": 0.9,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -5547,19 +5499,6 @@
           "assists": 15,
           "kda": 1.5,
           "csPerMin": 0.9
-        },
-        {
-          "championName": "Karma",
-          "championId": "43",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 4,
-          "deaths": 4,
-          "assists": 19,
-          "kda": 5.8,
-          "csPerMin": 1
         },
         {
           "championName": "Renata Glasc",
@@ -6118,45 +6057,10 @@
             3158
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXMswEuT4oLlcrfISJ611f3EYbLjfJTZes=",
-          "gameCreation": 1793241122000,
-          "gameDurationSeconds": 1409,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Karma",
-          "championId": "43",
-          "champLevel": 11,
-          "role": "SUPPORT",
-          "kills": 4,
-          "deaths": 4,
-          "assists": 19,
-          "kda": 5.75,
-          "cs": 24,
-          "csPerMin": 1,
-          "killParticipationPct": 0,
-          "damageDealt": 11956,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3870,
-            2065,
-            6620,
-            3158,
-            3067,
-            3114
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 16 partidas consultadas · 70.8% WR · KDA medio 5.1.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 15 partidas consultadas · 70.8% WR · KDA medio 5.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
