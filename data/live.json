@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T22:55:39.580Z",
-  "syncedAt": "2026-12-30T22:55:39.580Z",
+  "generatedAt": "2026-12-30T23:25:52.700Z",
+  "syncedAt": "2026-12-30T23:25:52.700Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1060,11 +1060,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 4.8,
-      "avgKills": 9.7,
-      "avgDeaths": 5.3,
-      "avgAssists": 9,
-      "avgCsPerMin": 0.9,
+      "avgKda": 4.1,
+      "avgKills": 8.5,
+      "avgDeaths": 6.5,
+      "avgAssists": 10,
+      "avgCsPerMin": 0.7,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1079,19 +1079,6 @@
           "assists": 12,
           "kda": 7.3,
           "csPerMin": 0.5
-        },
-        {
-          "championName": "Kha'Zix",
-          "championId": "121",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 12,
-          "deaths": 3,
-          "assists": 7,
-          "kda": 6.3,
-          "csPerMin": 1.4
         },
         {
           "championName": "Alistar",
@@ -1176,44 +1163,10 @@
             3190
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgUfUn1TnkvdPhpuBYnEs9jBBb7LBtr7qUE=",
-          "gameCreation": 1793401473000,
-          "gameDurationSeconds": 1620,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Kha'Zix",
-          "championId": "121",
-          "champLevel": 18,
-          "role": "JUNGLE",
-          "kills": 12,
-          "deaths": 3,
-          "assists": 7,
-          "kda": 6.33,
-          "cs": 39,
-          "csPerMin": 1.4,
-          "killParticipationPct": 0,
-          "damageDealt": 22860,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            3179,
-            3158,
-            3033,
-            6699,
-            6696
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 3 partidas consultadas · 68.1% WR · KDA medio 4.8.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 2 partidas consultadas · 68.1% WR · KDA medio 4.1.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
