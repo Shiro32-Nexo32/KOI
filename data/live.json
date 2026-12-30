@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T17:45:38.662Z",
-  "syncedAt": "2026-12-30T17:45:38.662Z",
+  "generatedAt": "2026-12-30T18:20:41.852Z",
+  "syncedAt": "2026-12-30T18:20:41.852Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1060,11 +1060,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 4.5,
-      "avgKills": 8.6,
-      "avgDeaths": 5,
-      "avgAssists": 8.4,
-      "avgCsPerMin": 1.1,
+      "avgKda": 5.2,
+      "avgKills": 10.5,
+      "avgDeaths": 4.8,
+      "avgAssists": 8.3,
+      "avgCsPerMin": 0.9,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1118,19 +1118,6 @@
           "assists": 6,
           "kda": 6.3,
           "csPerMin": 0.8
-        },
-        {
-          "championName": "Senna",
-          "championId": "235",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 1,
-          "deaths": 6,
-          "assists": 9,
-          "kda": 1.7,
-          "csPerMin": 1.9
         }
       ],
       "recentMatches": [
@@ -1271,45 +1258,10 @@
             4646
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVUMxzC5nJQdUESqhmdh-JcO3WaWzSomUc=",
-          "gameCreation": 1793382349000,
-          "gameDurationSeconds": 2556,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Senna",
-          "championId": "235",
-          "champLevel": 17,
-          "role": "SUPPORT",
-          "kills": 1,
-          "deaths": 6,
-          "assists": 9,
-          "kda": 1.67,
-          "cs": 79,
-          "csPerMin": 1.9,
-          "killParticipationPct": 0,
-          "damageDealt": 32851,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3877,
-            3111,
-            2525,
-            3071,
-            3087,
-            3086
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 5 partidas consultadas · 68.1% WR · KDA medio 4.5.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 4 partidas consultadas · 68.1% WR · KDA medio 5.2.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
