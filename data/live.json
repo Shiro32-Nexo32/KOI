@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:35:50.027Z",
-  "syncedAt": "2026-12-30T05:35:50.027Z",
+  "generatedAt": "2026-12-30T16:25:47.935Z",
+  "syncedAt": "2026-12-30T16:25:47.935Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -23,11 +23,11 @@
       "losses": 27,
       "winrate": 69.3,
       "streak": 1,
-      "avgKda": 1.6,
+      "avgKda": 2,
       "avgKills": 2,
-      "avgDeaths": 6,
-      "avgAssists": 7.7,
-      "avgCsPerMin": 5.1,
+      "avgDeaths": 5.5,
+      "avgAssists": 9.5,
+      "avgCsPerMin": 4.6,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -42,19 +42,6 @@
           "assists": 19,
           "kda": 2.1,
           "csPerMin": 4.6
-        },
-        {
-          "championName": "Ambessa",
-          "championId": "799",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 2,
-          "deaths": 7,
-          "assists": 4,
-          "kda": 0.9,
-          "csPerMin": 6.1
         }
       ],
       "recentMatches": [
@@ -125,43 +112,10 @@
             1055
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVkacE7LNlATwb3lSOl4erkCquNwtEYV6Y=",
-          "gameCreation": 1793376154000,
-          "gameDurationSeconds": 1692,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Ambessa",
-          "championId": "799",
-          "champLevel": 15,
-          "role": "TOP",
-          "kills": 2,
-          "deaths": 7,
-          "assists": 4,
-          "kda": 0.86,
-          "cs": 172,
-          "csPerMin": 6.1,
-          "killParticipationPct": 0,
-          "damageDealt": 18428,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerDot"
-          ],
-          "items": [
-            1001,
-            2420,
-            2520,
-            6699
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (25 LP)",
-      "analystSummary": "Myrwn: DIAMOND I 25 LP · 3 partidas consultadas · 69.3% WR · KDA medio 1.6.",
+      "analystSummary": "Myrwn: DIAMOND I 25 LP · 2 partidas consultadas · 69.3% WR · KDA medio 2.",
       "snapshots": [
         {
           "timestamp": 1791395153276,
