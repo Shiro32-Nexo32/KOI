@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T04:30:33.155Z",
-  "syncedAt": "2026-12-30T04:30:33.155Z",
+  "generatedAt": "2026-12-30T05:35:50.027Z",
+  "syncedAt": "2026-12-30T05:35:50.027Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1189,10 +1189,10 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 3.7,
-      "avgKills": 6.4,
-      "avgDeaths": 5.3,
-      "avgAssists": 9.1,
+      "avgKda": 3.9,
+      "avgKills": 7.3,
+      "avgDeaths": 4.7,
+      "avgAssists": 7.2,
       "avgCsPerMin": 1,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -1273,19 +1273,6 @@
           "assists": 1,
           "kda": 0.7,
           "csPerMin": 0.5
-        },
-        {
-          "championName": "Blitzcrank",
-          "championId": "53",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 1,
-          "deaths": 9,
-          "assists": 21,
-          "kda": 2.4,
-          "csPerMin": 0.8
         }
       ],
       "recentMatches": [
@@ -1494,45 +1481,10 @@
             1033
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgW5Kg5r0ZaUkLdt1VlTpetQVUqx8TrmP74=",
-          "gameCreation": 1793336776000,
-          "gameDurationSeconds": 2063,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Blitzcrank",
-          "championId": "53",
-          "champLevel": 14,
-          "role": "SUPPORT",
-          "kills": 1,
-          "deaths": 9,
-          "assists": 21,
-          "kda": 2.44,
-          "cs": 29,
-          "csPerMin": 0.8,
-          "killParticipationPct": 0,
-          "damageDealt": 9866,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            3222,
-            3109,
-            3110,
-            1029,
-            3158
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 7 partidas consultadas · 68.1% WR · KDA medio 3.7.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 6 partidas consultadas · 68.1% WR · KDA medio 3.9.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
