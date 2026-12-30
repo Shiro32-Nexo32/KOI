@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T18:20:41.852Z",
-  "syncedAt": "2026-12-30T18:20:41.852Z",
+  "generatedAt": "2026-12-30T22:55:39.580Z",
+  "syncedAt": "2026-12-30T22:55:39.580Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1060,10 +1060,10 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 5.2,
-      "avgKills": 10.5,
-      "avgDeaths": 4.8,
-      "avgAssists": 8.3,
+      "avgKda": 4.8,
+      "avgKills": 9.7,
+      "avgDeaths": 5.3,
+      "avgAssists": 9,
       "avgCsPerMin": 0.9,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -1104,19 +1104,6 @@
           "deaths": 9,
           "assists": 8,
           "kda": 0.9,
-          "csPerMin": 0.8
-        },
-        {
-          "championName": "Locke",
-          "championId": "805",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 13,
-          "deaths": 3,
-          "assists": 6,
-          "kda": 6.3,
           "csPerMin": 0.8
         }
       ],
@@ -1223,45 +1210,10 @@
             6696
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgUFT2HQ_u-wr0XEa0V27waFBSUYNxx-vyY=",
-          "gameCreation": 1793399511000,
-          "gameDurationSeconds": 1751,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Locke",
-          "championId": "805",
-          "champLevel": 18,
-          "role": "JUNGLE",
-          "kills": 13,
-          "deaths": 3,
-          "assists": 6,
-          "kda": 6.33,
-          "cs": 22,
-          "csPerMin": 0.8,
-          "killParticipationPct": 0,
-          "damageDealt": 24569,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            3089,
-            3100,
-            3041,
-            4645,
-            3020,
-            4646
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 4 partidas consultadas · 68.1% WR · KDA medio 5.2.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 3 partidas consultadas · 68.1% WR · KDA medio 4.8.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -2669,7 +2621,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 1,
+      "formRank": 2,
       "eloRank": 5,
       "remakeLossMatchIds": [
         "eq3KyFixtgWRrHwjCERdYBvDPB5uGIhtQ4D3sSnOC6A="
@@ -2693,11 +2645,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 9.4,
-      "avgKills": 8,
-      "avgDeaths": 3,
-      "avgAssists": 7,
-      "avgCsPerMin": 10.2,
+      "avgKda": 16,
+      "avgKills": 10,
+      "avgDeaths": 1,
+      "avgAssists": 6,
+      "avgCsPerMin": 10.4,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -2712,19 +2664,6 @@
           "assists": 6,
           "kda": 16,
           "csPerMin": 10.4
-        },
-        {
-          "championName": "Ziggs",
-          "championId": "115",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 6,
-          "deaths": 5,
-          "assists": 8,
-          "kda": 2.8,
-          "csPerMin": 10
         }
       ],
       "recentMatches": [
@@ -2762,45 +2701,10 @@
             1086
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgWZb6s1Q4YgcqWhV8wmfau62CWHQuWb4Lg=",
-          "gameCreation": 1793399565000,
-          "gameDurationSeconds": 2105,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Ziggs",
-          "championId": "115",
-          "champLevel": 18,
-          "role": "ADC",
-          "kills": 6,
-          "deaths": 5,
-          "assists": 8,
-          "kda": 2.8,
-          "cs": 350,
-          "csPerMin": 10,
-          "killParticipationPct": 0,
-          "damageDealt": 33789,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerTeleport",
-            "SummonerFlash"
-          ],
-          "items": [
-            4630,
-            1026,
-            3157,
-            3089,
-            4645,
-            6655
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 2 partidas consultadas · 69.2% WR · KDA medio 9.4.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 1 partidas consultadas · 69.2% WR · KDA medio 16.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -4036,7 +3940,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 2,
+      "formRank": 1,
       "eloRank": 2,
       "remakeLossMatchIds": []
     },
@@ -4058,11 +3962,11 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 6.1,
-      "avgKills": 1.3,
-      "avgDeaths": 6,
-      "avgAssists": 20,
-      "avgCsPerMin": 1,
+      "avgKda": 6.7,
+      "avgKills": 1.7,
+      "avgDeaths": 6.3,
+      "avgAssists": 19.3,
+      "avgCsPerMin": 1.1,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -4090,19 +3994,6 @@
           "assists": 11,
           "kda": 14,
           "csPerMin": 1.1
-        },
-        {
-          "championName": "Blitzcrank",
-          "championId": "53",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 0,
-          "deaths": 5,
-          "assists": 22,
-          "kda": 4.4,
-          "csPerMin": 0.7
         },
         {
           "championName": "Renata Glasc",
@@ -4222,45 +4113,10 @@
             3916
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgWZb6s1Q4YgcqWhV8wmfau62CWHQuWb4Lg=",
-          "gameCreation": 1793399565000,
-          "gameDurationSeconds": 2105,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Blitzcrank",
-          "championId": "53",
-          "champLevel": 15,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 5,
-          "assists": 22,
-          "kda": 4.4,
-          "cs": 25,
-          "csPerMin": 0.7,
-          "killParticipationPct": 0,
-          "damageDealt": 11861,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            6657,
-            3050,
-            3009,
-            2525,
-            1004
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 4 partidas consultadas · 70.8% WR · KDA medio 6.1.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 3 partidas consultadas · 70.8% WR · KDA medio 6.7.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
