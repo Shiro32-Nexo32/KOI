@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:15:37.710Z",
-  "syncedAt": "2026-12-30T02:15:37.710Z",
+  "generatedAt": "2026-12-30T02:50:35.254Z",
+  "syncedAt": "2026-12-30T02:50:35.254Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1189,11 +1189,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 3.9,
-      "avgKills": 4.8,
-      "avgDeaths": 4.3,
-      "avgAssists": 9.5,
-      "avgCsPerMin": 0.9,
+      "avgKda": 3.3,
+      "avgKills": 5,
+      "avgDeaths": 4.6,
+      "avgAssists": 8.9,
+      "avgCsPerMin": 0.8,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1208,19 +1208,6 @@
           "assists": 24,
           "kda": 1.8,
           "csPerMin": 0.7
-        },
-        {
-          "championName": "Senna",
-          "championId": "235",
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "winrate": 50,
-          "kills": 4,
-          "deaths": 8,
-          "assists": 24,
-          "kda": 3.5,
-          "csPerMin": 1.9
         },
         {
           "championName": "Lee Sin",
@@ -1260,6 +1247,19 @@
           "assists": 6,
           "kda": 6.3,
           "csPerMin": 0.8
+        },
+        {
+          "championName": "Senna",
+          "championId": "235",
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "winrate": 0,
+          "kills": 1,
+          "deaths": 6,
+          "assists": 9,
+          "kda": 1.7,
+          "csPerMin": 1.9
         },
         {
           "championName": "Bard",
@@ -1608,44 +1608,10 @@
             3190
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXoDVXQ0lBsRFLoEoDF17b7gbpmE4m99jE=",
-          "gameCreation": 1793328002000,
-          "gameDurationSeconds": 1582,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Senna",
-          "championId": "235",
-          "champLevel": 14,
-          "role": "SUPPORT",
-          "kills": 3,
-          "deaths": 2,
-          "assists": 15,
-          "kda": 9,
-          "cs": 50,
-          "csPerMin": 1.9,
-          "killParticipationPct": 0,
-          "damageDealt": 21471,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3877,
-            1011,
-            3087,
-            3047,
-            6620
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 10 partidas consultadas · 68.1% WR · KDA medio 3.9.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 9 partidas consultadas · 68.1% WR · KDA medio 3.3.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -3077,26 +3043,13 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 4.2,
-      "avgKills": 5.2,
-      "avgDeaths": 6.6,
+      "avgKda": 5,
+      "avgKills": 6.3,
+      "avgDeaths": 6.8,
       "avgAssists": 4.8,
-      "avgCsPerMin": 8.5,
+      "avgCsPerMin": 8.6,
       "avgKillParticipationPct": 0,
       "champions": [
-        {
-          "championName": "Lucian",
-          "championId": "236",
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "winrate": 50,
-          "kills": 9,
-          "deaths": 18,
-          "assists": 7,
-          "kda": 0.9,
-          "csPerMin": 7.7
-        },
         {
           "championName": "Xayah",
           "championId": "498",
@@ -3109,6 +3062,19 @@
           "assists": 6,
           "kda": 16,
           "csPerMin": 10.4
+        },
+        {
+          "championName": "Lucian",
+          "championId": "236",
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "winrate": 100,
+          "kills": 8,
+          "deaths": 12,
+          "assists": 2,
+          "kda": 0.8,
+          "csPerMin": 7.1
         },
         {
           "championName": "Ziggs",
@@ -3277,45 +3243,10 @@
             1018
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXoDVXQ0lBsRFLoEoDF17b7gbpmE4m99jE=",
-          "gameCreation": 1793328002000,
-          "gameDurationSeconds": 1582,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Lucian",
-          "championId": "236",
-          "champLevel": 13,
-          "role": "ADC",
-          "kills": 1,
-          "deaths": 6,
-          "assists": 5,
-          "kda": 1,
-          "cs": 220,
-          "csPerMin": 8.3,
-          "killParticipationPct": 0,
-          "damageDealt": 19432,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerBarrier",
-            "SummonerFlash"
-          ],
-          "items": [
-            2055,
-            3031,
-            3508,
-            6675,
-            1036,
-            1086
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 5 partidas consultadas · 69.2% WR · KDA medio 4.2.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 4 partidas consultadas · 69.2% WR · KDA medio 5.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
