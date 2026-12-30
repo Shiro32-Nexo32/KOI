@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T00:05:47.388Z",
-  "syncedAt": "2026-12-30T00:05:47.388Z",
+  "generatedAt": "2026-12-30T01:10:48.346Z",
+  "syncedAt": "2026-12-30T01:10:48.346Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3172,11 +3172,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 3.9,
-      "avgKills": 6.3,
-      "avgDeaths": 6.5,
-      "avgAssists": 4.2,
-      "avgCsPerMin": 7.1,
+      "avgKda": 4.2,
+      "avgKills": 5.2,
+      "avgDeaths": 6.6,
+      "avgAssists": 4.8,
+      "avgCsPerMin": 8.5,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -3230,19 +3230,6 @@
           "assists": 3,
           "kda": 0.4,
           "csPerMin": 6.8
-        },
-        {
-          "championName": "Lee Sin",
-          "championId": "64",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 12,
-          "deaths": 6,
-          "assists": 1,
-          "kda": 2.2,
-          "csPerMin": 0.2
         }
       ],
       "recentMatches": [
@@ -3420,44 +3407,10 @@
             1086
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXjpU5LlvUcMGFCg_EvWfNXAvs-pf6SNiQ=",
-          "gameCreation": 1793322550000,
-          "gameDurationSeconds": 1858,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Lee Sin",
-          "championId": "64",
-          "champLevel": 15,
-          "role": "JUNGLE",
-          "kills": 12,
-          "deaths": 6,
-          "assists": 1,
-          "kda": 2.17,
-          "cs": 7,
-          "csPerMin": 0.2,
-          "killParticipationPct": 0,
-          "damageDealt": 21376,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerSmite",
-            "SummonerFlash"
-          ],
-          "items": [
-            6692,
-            3047,
-            3071,
-            6333,
-            3156
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 6 partidas consultadas · 69.2% WR · KDA medio 3.9.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 5 partidas consultadas · 69.2% WR · KDA medio 4.2.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -4715,11 +4668,11 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 4.8,
-      "avgKills": 1.8,
-      "avgDeaths": 5.8,
-      "avgAssists": 14.8,
-      "avgCsPerMin": 1,
+      "avgKda": 5.3,
+      "avgKills": 2,
+      "avgDeaths": 5.4,
+      "avgAssists": 15.7,
+      "avgCsPerMin": 1.1,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -4799,19 +4752,6 @@
           "assists": 2,
           "kda": 1.5,
           "csPerMin": 1.9
-        },
-        {
-          "championName": "Rakan",
-          "championId": "497",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 0,
-          "deaths": 8,
-          "assists": 8,
-          "kda": 1,
-          "csPerMin": 0.8
         }
       ],
       "recentMatches": [
@@ -5056,45 +4996,10 @@
             3158
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVAK-00OiJ-1TyFrep9gui3HiIVoonK8FE=",
-          "gameCreation": 1793321655000,
-          "gameDurationSeconds": 1456,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Rakan",
-          "championId": "497",
-          "champLevel": 10,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 8,
-          "assists": 8,
-          "kda": 1,
-          "cs": 19,
-          "csPerMin": 0.8,
-          "killParticipationPct": 0,
-          "damageDealt": 6468,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            3050,
-            3111,
-            3067,
-            1029,
-            1033
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 8 partidas consultadas · 70.8% WR · KDA medio 4.8.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 7 partidas consultadas · 70.8% WR · KDA medio 5.3.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
