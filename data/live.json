@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:50:35.254Z",
-  "syncedAt": "2026-12-30T02:50:35.254Z",
+  "generatedAt": "2026-12-30T03:25:30.997Z",
+  "syncedAt": "2026-12-30T03:25:30.997Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1189,26 +1189,13 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 3.3,
-      "avgKills": 5,
+      "avgKda": 3.2,
+      "avgKills": 5.6,
       "avgDeaths": 4.6,
-      "avgAssists": 8.9,
+      "avgAssists": 8,
       "avgCsPerMin": 0.8,
       "avgKillParticipationPct": 0,
       "champions": [
-        {
-          "championName": "Alistar",
-          "championId": "12",
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "winrate": 50,
-          "kills": 0,
-          "deaths": 13,
-          "assists": 24,
-          "kda": 1.8,
-          "csPerMin": 0.7
-        },
         {
           "championName": "Lee Sin",
           "championId": "64",
@@ -1234,6 +1221,19 @@
           "assists": 7,
           "kda": 6.3,
           "csPerMin": 1.4
+        },
+        {
+          "championName": "Alistar",
+          "championId": "12",
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "winrate": 0,
+          "kills": 0,
+          "deaths": 9,
+          "assists": 8,
+          "kda": 0.9,
+          "csPerMin": 0.8
         },
         {
           "championName": "Locke",
@@ -1573,45 +1573,10 @@
             2003
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVfxU9SYZxlUH71_doBnXCMA7sH-IJrX5s=",
-          "gameCreation": 1793330495000,
-          "gameDurationSeconds": 1268,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Alistar",
-          "championId": "12",
-          "champLevel": 10,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 4,
-          "assists": 16,
-          "kda": 4,
-          "cs": 13,
-          "csPerMin": 0.6,
-          "killParticipationPct": 0,
-          "damageDealt": 5086,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            3158,
-            2031,
-            3067,
-            1029,
-            3190
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 9 partidas consultadas · 68.1% WR · KDA medio 3.3.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 8 partidas consultadas · 68.1% WR · KDA medio 3.2.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
