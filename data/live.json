@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T16:25:47.935Z",
-  "syncedAt": "2026-12-30T16:25:47.935Z",
+  "generatedAt": "2026-12-30T16:35:41.306Z",
+  "syncedAt": "2026-12-30T16:35:41.306Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -2870,11 +2870,11 @@
       "losses": 36,
       "winrate": 69.2,
       "streak": 1,
-      "avgKda": 5,
-      "avgKills": 6.3,
-      "avgDeaths": 6.8,
-      "avgAssists": 4.8,
-      "avgCsPerMin": 8.6,
+      "avgKda": 6.5,
+      "avgKills": 8,
+      "avgDeaths": 6,
+      "avgAssists": 5.3,
+      "avgCsPerMin": 9.2,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -2915,19 +2915,6 @@
           "assists": 8,
           "kda": 2.8,
           "csPerMin": 10
-        },
-        {
-          "championName": "Aphelios",
-          "championId": "523",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 1,
-          "deaths": 9,
-          "assists": 3,
-          "kda": 0.4,
-          "csPerMin": 6.8
         }
       ],
       "recentMatches": [
@@ -3035,45 +3022,10 @@
             1086
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgU5vc5-vwNA7aefqXIw62xJAWM6A0cBXKo=",
-          "gameCreation": 1793378135000,
-          "gameDurationSeconds": 1689,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Aphelios",
-          "championId": "523",
-          "champLevel": 14,
-          "role": "ADC",
-          "kills": 1,
-          "deaths": 9,
-          "assists": 3,
-          "kda": 0.44,
-          "cs": 191,
-          "csPerMin": 6.8,
-          "killParticipationPct": 0,
-          "damageDealt": 8040,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerBoost",
-            "SummonerFlash"
-          ],
-          "items": [
-            1086,
-            3036,
-            6676,
-            1038,
-            1037,
-            1018
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 4 partidas consultadas · 69.2% WR · KDA medio 5.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 3 partidas consultadas · 69.2% WR · KDA medio 6.5.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
