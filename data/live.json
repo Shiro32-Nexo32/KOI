@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T01:10:48.346Z",
-  "syncedAt": "2026-12-30T01:10:48.346Z",
+  "generatedAt": "2026-12-30T01:45:33.355Z",
+  "syncedAt": "2026-12-30T01:45:33.355Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1189,11 +1189,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 4.3,
-      "avgKills": 5.8,
-      "avgDeaths": 4.3,
-      "avgAssists": 10,
-      "avgCsPerMin": 1,
+      "avgKda": 3.9,
+      "avgKills": 5.5,
+      "avgDeaths": 4.5,
+      "avgAssists": 10.3,
+      "avgCsPerMin": 1.1,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1260,19 +1260,6 @@
           "assists": 18,
           "kda": 4.3,
           "csPerMin": 2.4
-        },
-        {
-          "championName": "Qiyana",
-          "championId": "246",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 10,
-          "deaths": 2,
-          "assists": 7,
-          "kda": 8.5,
-          "csPerMin": 0.7
         },
         {
           "championName": "Locke",
@@ -1703,44 +1690,10 @@
             3031
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgWN3V-j4K6vmdLVUUDmDqTR1BAI8PHP_og=",
-          "gameCreation": 1793323248000,
-          "gameDurationSeconds": 1500,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Qiyana",
-          "championId": "246",
-          "champLevel": 17,
-          "role": "JUNGLE",
-          "kills": 10,
-          "deaths": 2,
-          "assists": 7,
-          "kda": 8.5,
-          "cs": 18,
-          "csPerMin": 0.7,
-          "killParticipationPct": 0,
-          "damageDealt": 23340,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            3158,
-            3036,
-            6699,
-            2520,
-            3142
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 12 partidas consultadas · 68.1% WR · KDA medio 4.3.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 11 partidas consultadas · 68.1% WR · KDA medio 3.9.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -4668,11 +4621,11 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 5.3,
-      "avgKills": 2,
-      "avgDeaths": 5.4,
-      "avgAssists": 15.7,
-      "avgCsPerMin": 1.1,
+      "avgKda": 6,
+      "avgKills": 2.2,
+      "avgDeaths": 6,
+      "avgAssists": 18,
+      "avgCsPerMin": 0.9,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -4739,19 +4692,6 @@
           "assists": 10,
           "kda": 1.7,
           "csPerMin": 0.5
-        },
-        {
-          "championName": "Bard",
-          "championId": "432",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 1,
-          "deaths": 2,
-          "assists": 2,
-          "kda": 1.5,
-          "csPerMin": 1.9
         }
       ],
       "recentMatches": [
@@ -4962,44 +4902,10 @@
             3047
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgXBAlTI2NVLJh7AJOmaQgB1HvoHgAgx2NU=",
-          "gameCreation": 1793324289000,
-          "gameDurationSeconds": 932,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Bard",
-          "championId": "432",
-          "champLevel": 7,
-          "role": "SUPPORT",
-          "kills": 1,
-          "deaths": 2,
-          "assists": 2,
-          "kda": 1.5,
-          "cs": 29,
-          "csPerMin": 1.9,
-          "killParticipationPct": 0,
-          "damageDealt": 3287,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3877,
-            3190,
-            2031,
-            1028,
-            3158
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 7 partidas consultadas · 70.8% WR · KDA medio 5.3.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 6 partidas consultadas · 70.8% WR · KDA medio 6.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
