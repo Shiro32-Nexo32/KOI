@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T03:25:30.997Z",
-  "syncedAt": "2026-12-30T03:25:30.997Z",
+  "generatedAt": "2026-12-30T04:30:33.155Z",
+  "syncedAt": "2026-12-30T04:30:33.155Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1189,11 +1189,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 3.2,
-      "avgKills": 5.6,
-      "avgDeaths": 4.6,
-      "avgAssists": 8,
-      "avgCsPerMin": 0.8,
+      "avgKda": 3.7,
+      "avgKills": 6.4,
+      "avgDeaths": 5.3,
+      "avgAssists": 9.1,
+      "avgCsPerMin": 1,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1286,19 +1286,6 @@
           "assists": 21,
           "kda": 2.4,
           "csPerMin": 0.8
-        },
-        {
-          "championName": "Rakan",
-          "championId": "497",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 0,
-          "deaths": 0,
-          "assists": 0,
-          "kda": 0,
-          "csPerMin": 0
         }
       ],
       "recentMatches": [
@@ -1542,41 +1529,10 @@
             3158
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVVswhULfXGK6vDJRLqz0ihBxPaxCftpcA=",
-          "gameCreation": 1793333057000,
-          "gameDurationSeconds": 71,
-          "queueType": "SOLORANKED",
-          "isRemake": true,
-          "win": false,
-          "championName": "Rakan",
-          "championId": "497",
-          "champLevel": 1,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 0,
-          "assists": 0,
-          "kda": 0,
-          "cs": 0,
-          "csPerMin": 0,
-          "killParticipationPct": 0,
-          "damageDealt": 334,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3865,
-            2003
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 8 partidas consultadas · 68.1% WR · KDA medio 3.2.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 7 partidas consultadas · 68.1% WR · KDA medio 3.7.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
