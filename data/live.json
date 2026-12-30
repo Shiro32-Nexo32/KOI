@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:33:46.031Z",
-  "syncedAt": "2026-12-29T23:33:46.031Z",
+  "generatedAt": "2026-12-30T00:05:47.388Z",
+  "syncedAt": "2026-12-30T00:05:47.388Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -4715,10 +4715,10 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 6.4,
-      "avgKills": 2.8,
-      "avgDeaths": 5.2,
-      "avgAssists": 14,
+      "avgKda": 4.8,
+      "avgKills": 1.8,
+      "avgDeaths": 5.8,
+      "avgAssists": 14.8,
       "avgCsPerMin": 1,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -4734,19 +4734,6 @@
           "assists": 29,
           "kda": 11,
           "csPerMin": 1.1
-        },
-        {
-          "championName": "Lee Sin",
-          "championId": "64",
-          "games": 2,
-          "wins": 1,
-          "losses": 1,
-          "winrate": 50,
-          "kills": 18,
-          "deaths": 11,
-          "assists": 18,
-          "kda": 3.3,
-          "csPerMin": 0.5
         },
         {
           "championName": "Leona",
@@ -4786,6 +4773,19 @@
           "assists": 24,
           "kda": 2,
           "csPerMin": 1
+        },
+        {
+          "championName": "Lee Sin",
+          "championId": "64",
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "winrate": 0,
+          "kills": 7,
+          "deaths": 10,
+          "assists": 10,
+          "kda": 1.7,
+          "csPerMin": 0.5
         },
         {
           "championName": "Bard",
@@ -5091,43 +5091,10 @@
             1033
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgWgHeiIxWMSg-aoXJTy7xxSXRWp0hlBo0Y=",
-          "gameCreation": 1793317181000,
-          "gameDurationSeconds": 1365,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Lee Sin",
-          "championId": "64",
-          "champLevel": 15,
-          "role": "JUNGLE",
-          "kills": 11,
-          "deaths": 1,
-          "assists": 8,
-          "kda": 19,
-          "cs": 11,
-          "csPerMin": 0.5,
-          "killParticipationPct": 0,
-          "damageDealt": 22343,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerSmite"
-          ],
-          "items": [
-            3156,
-            6692,
-            2422,
-            6333
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 9 partidas consultadas · 70.8% WR · KDA medio 6.4.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 8 partidas consultadas · 70.8% WR · KDA medio 4.8.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
