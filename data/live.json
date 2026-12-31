@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T03:55:36.737Z",
-  "syncedAt": "2026-12-31T03:55:36.737Z",
+  "generatedAt": "2026-12-31T04:30:38.665Z",
+  "syncedAt": "2026-12-31T04:30:38.665Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -1034,7 +1034,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 5,
+      "formRank": 4,
       "eloRank": 4,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
@@ -1060,11 +1060,11 @@
       "losses": 37,
       "winrate": 68.1,
       "streak": 1,
-      "avgKda": 4.1,
-      "avgKills": 8.5,
-      "avgDeaths": 6.5,
-      "avgAssists": 10,
-      "avgCsPerMin": 0.7,
+      "avgKda": 7.3,
+      "avgKills": 17,
+      "avgDeaths": 4,
+      "avgAssists": 12,
+      "avgCsPerMin": 0.5,
       "avgKillParticipationPct": 0,
       "champions": [
         {
@@ -1079,19 +1079,6 @@
           "assists": 12,
           "kda": 7.3,
           "csPerMin": 0.5
-        },
-        {
-          "championName": "Alistar",
-          "championId": "12",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 0,
-          "deaths": 9,
-          "assists": 8,
-          "kda": 0.9,
-          "csPerMin": 0.8
         }
       ],
       "recentMatches": [
@@ -1128,45 +1115,10 @@
             2520
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgX_JwJDrdw3dJ1_NuYw83MGs9y5w4e6xR0=",
-          "gameCreation": 1793419332000,
-          "gameDurationSeconds": 1574,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Alistar",
-          "championId": "12",
-          "champLevel": 11,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 9,
-          "assists": 8,
-          "kda": 0.89,
-          "cs": 21,
-          "csPerMin": 0.8,
-          "killParticipationPct": 0,
-          "damageDealt": 4341,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            2031,
-            3067,
-            1031,
-            3158,
-            3190
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Elyoya: DIAMOND I 75 LP · 2 partidas consultadas · 68.1% WR · KDA medio 4.1.",
+      "analystSummary": "Elyoya: DIAMOND I 75 LP · 1 partidas consultadas · 68.1% WR · KDA medio 7.3.",
       "snapshots": [
         {
           "timestamp": 1791395159247,
@@ -2420,7 +2372,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 4,
+      "formRank": 2,
       "eloRank": 1,
       "remakeLossMatchIds": [
         "eq3KyFixtgWrEXSuN97sUGM-ft_qTZKblXJe80ZxikM=",
@@ -2574,7 +2526,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 2,
+      "formRank": 1,
       "eloRank": 5,
       "remakeLossMatchIds": [
         "eq3KyFixtgWRrHwjCERdYBvDPB5uGIhtQ4D3sSnOC6A="
@@ -2597,67 +2549,17 @@
       "wins": 81,
       "losses": 36,
       "winrate": 69.2,
-      "streak": 1,
-      "avgKda": 16,
-      "avgKills": 10,
-      "avgDeaths": 1,
-      "avgAssists": 6,
-      "avgCsPerMin": 10.4,
+      "streak": 0,
+      "avgKda": 0,
+      "avgKills": 0,
+      "avgDeaths": 0,
+      "avgAssists": 0,
+      "avgCsPerMin": 0,
       "avgKillParticipationPct": 0,
-      "champions": [
-        {
-          "championName": "Xayah",
-          "championId": "498",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 10,
-          "deaths": 1,
-          "assists": 6,
-          "kda": 16,
-          "csPerMin": 10.4
-        }
-      ],
-      "recentMatches": [
-        {
-          "matchId": "eq3KyFixtgXimvuAF9vM7fKWYXcZvbHSOiELNw-0XQk=",
-          "gameCreation": 1793419163000,
-          "gameDurationSeconds": 1541,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Xayah",
-          "championId": "498",
-          "champLevel": 15,
-          "role": "ADC",
-          "kills": 10,
-          "deaths": 1,
-          "assists": 6,
-          "kda": 16,
-          "cs": 266,
-          "csPerMin": 10.4,
-          "killParticipationPct": 0,
-          "damageDealt": 24924,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerExhaust",
-            "SummonerFlash"
-          ],
-          "items": [
-            3032,
-            6675,
-            3133,
-            3155,
-            3031,
-            1086
-          ],
-          "tags": []
-        }
-      ],
+      "champions": [],
+      "recentMatches": [],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Supa: DIAMOND I 75 LP · 1 partidas consultadas · 69.2% WR · KDA medio 16.",
+      "analystSummary": "Supa: DIAMOND I 75 LP · 0 partidas consultadas · 69.2% WR · KDA medio 0.",
       "snapshots": [
         {
           "timestamp": 1791395177544,
@@ -3893,7 +3795,7 @@
           "note": "Sincronización automática desde OP.GG"
         }
       ],
-      "formRank": 1,
+      "formRank": 5,
       "eloRank": 2,
       "remakeLossMatchIds": []
     },
@@ -3914,66 +3816,17 @@
       "wins": 85,
       "losses": 35,
       "winrate": 70.8,
-      "streak": 1,
-      "avgKda": 4.2,
-      "avgKills": 2,
-      "avgDeaths": 6,
-      "avgAssists": 23,
-      "avgCsPerMin": 1.1,
+      "streak": 0,
+      "avgKda": 0,
+      "avgKills": 0,
+      "avgDeaths": 0,
+      "avgAssists": 0,
+      "avgCsPerMin": 0,
       "avgKillParticipationPct": 0,
-      "champions": [
-        {
-          "championName": "Leona",
-          "championId": "89",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 2,
-          "deaths": 6,
-          "assists": 23,
-          "kda": 4.2,
-          "csPerMin": 1.1
-        }
-      ],
-      "recentMatches": [
-        {
-          "matchId": "eq3KyFixtgUg0_t_Rw5_Ql5wS7LzED6nFaEWnjsnCxw=",
-          "gameCreation": 1793419678000,
-          "gameDurationSeconds": 1463,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Leona",
-          "championId": "89",
-          "champLevel": 12,
-          "role": "SUPPORT",
-          "kills": 2,
-          "deaths": 6,
-          "assists": 23,
-          "kda": 4.17,
-          "cs": 27,
-          "csPerMin": 1.1,
-          "killParticipationPct": 0,
-          "damageDealt": 10544,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            3190,
-            2525,
-            3111,
-            3067
-          ],
-          "tags": []
-        }
-      ],
+      "champions": [],
+      "recentMatches": [],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 1 partidas consultadas · 70.8% WR · KDA medio 4.2.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 0 partidas consultadas · 70.8% WR · KDA medio 0.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
