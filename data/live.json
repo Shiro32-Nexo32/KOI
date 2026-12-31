@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:25:52.700Z",
-  "syncedAt": "2026-12-30T23:25:52.700Z",
+  "generatedAt": "2026-12-31T00:00:42.232Z",
+  "syncedAt": "2026-12-31T00:00:42.232Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3915,10 +3915,10 @@
       "losses": 35,
       "winrate": 70.8,
       "streak": 2,
-      "avgKda": 6.7,
-      "avgKills": 1.7,
-      "avgDeaths": 6.3,
-      "avgAssists": 19.3,
+      "avgKda": 9.1,
+      "avgKills": 2.5,
+      "avgDeaths": 3.5,
+      "avgAssists": 17,
       "avgCsPerMin": 1.1,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -3947,19 +3947,6 @@
           "assists": 11,
           "kda": 14,
           "csPerMin": 1.1
-        },
-        {
-          "championName": "Renata Glasc",
-          "championId": "888",
-          "games": 1,
-          "wins": 0,
-          "losses": 1,
-          "winrate": 0,
-          "kills": 0,
-          "deaths": 12,
-          "assists": 24,
-          "kda": 2,
-          "csPerMin": 1
         }
       ],
       "recentMatches": [
@@ -4031,45 +4018,10 @@
             2022
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgVNwAsTA2c3vI7sDAeSs-n2FA1-4rW4XrM=",
-          "gameCreation": 1793403239000,
-          "gameDurationSeconds": 2389,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": false,
-          "championName": "Renata Glasc",
-          "championId": "888",
-          "champLevel": 16,
-          "role": "SUPPORT",
-          "kills": 0,
-          "deaths": 12,
-          "assists": 24,
-          "kda": 2,
-          "cs": 39,
-          "csPerMin": 1,
-          "killParticipationPct": 0,
-          "damageDealt": 9320,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3869,
-            3190,
-            3222,
-            3158,
-            2524,
-            3916
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 3 partidas consultadas · 70.8% WR · KDA medio 6.7.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 2 partidas consultadas · 70.8% WR · KDA medio 9.1.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
