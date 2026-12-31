@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T00:00:42.232Z",
-  "syncedAt": "2026-12-31T00:00:42.232Z",
+  "generatedAt": "2026-12-31T03:55:36.737Z",
+  "syncedAt": "2026-12-31T03:55:36.737Z",
   "source": "OP.GG",
   "sourceType": "official-opgg-mcp",
   "status": "ok",
@@ -3914,11 +3914,11 @@
       "wins": 85,
       "losses": 35,
       "winrate": 70.8,
-      "streak": 2,
-      "avgKda": 9.1,
-      "avgKills": 2.5,
-      "avgDeaths": 3.5,
-      "avgAssists": 17,
+      "streak": 1,
+      "avgKda": 4.2,
+      "avgKills": 2,
+      "avgDeaths": 6,
+      "avgAssists": 23,
       "avgCsPerMin": 1.1,
       "avgKillParticipationPct": 0,
       "champions": [
@@ -3933,19 +3933,6 @@
           "deaths": 6,
           "assists": 23,
           "kda": 4.2,
-          "csPerMin": 1.1
-        },
-        {
-          "championName": "Alistar",
-          "championId": "12",
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "winrate": 100,
-          "kills": 3,
-          "deaths": 1,
-          "assists": 11,
-          "kda": 14,
           "csPerMin": 1.1
         }
       ],
@@ -3983,45 +3970,10 @@
             3067
           ],
           "tags": []
-        },
-        {
-          "matchId": "eq3KyFixtgX8zc3kcndo05iq6Z5iyB0t4wie24SCr-M=",
-          "gameCreation": 1793417471000,
-          "gameDurationSeconds": 935,
-          "queueType": "SOLORANKED",
-          "isRemake": false,
-          "win": true,
-          "championName": "Alistar",
-          "championId": "12",
-          "champLevel": 9,
-          "role": "SUPPORT",
-          "kills": 3,
-          "deaths": 1,
-          "assists": 11,
-          "kda": 14,
-          "cs": 17,
-          "csPerMin": 1.1,
-          "killParticipationPct": 0,
-          "damageDealt": 6644,
-          "damagePct": 0,
-          "visionScore": 0,
-          "spells": [
-            "SummonerFlash",
-            "SummonerHeal"
-          ],
-          "items": [
-            3876,
-            2031,
-            3050,
-            3009,
-            1028,
-            2022
-          ],
-          "tags": []
         }
       ],
       "statusBadge": "DIAMOND I (75 LP)",
-      "analystSummary": "Alvaro: DIAMOND I 75 LP · 2 partidas consultadas · 70.8% WR · KDA medio 9.1.",
+      "analystSummary": "Alvaro: DIAMOND I 75 LP · 1 partidas consultadas · 70.8% WR · KDA medio 4.2.",
       "snapshots": [
         {
           "timestamp": 1791395185391,
